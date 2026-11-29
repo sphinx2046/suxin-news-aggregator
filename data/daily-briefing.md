@@ -1,4 +1,4 @@
-# 素心拾穗 · 每日情报 · 2026-11-28（周六）
+# 素心拾穗 · 每日情报 · 2026-11-29（周日）
 
 > 主攻：素心拾穗（践行记录） | 辅：路边放映日记 | 素心观禅暂停
 
@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [用AI接手老项目，就用这4大步骤，6大工具！(长文，收藏)](https://mp.weixin.qq.com/s/TCfLBW8xN2zR_1UC4CduYg) | 架构师之路 | AI |
-| 2 | [黎曼猜想之后，数学家正在被迫换一种活法](https://mp.weixin.qq.com/s/9bl82MswdWeK2gsvEn07ug) | 夕小瑶科技说 | 其他 |
-| 3 | [Manus联创张涛北大复盘：为何Agent时代免费补贴必死？](https://mp.weixin.qq.com/s/Jpig6UCf0eUrzCeIeZmJzA) | AI前线 | AI/认知 |
-| 4 | [我比黄仁勋更早看到英伟达的未来”！AI 教父回击老黄，直言大规模...](https://mp.weixin.qq.com/s/BRUH0i6uGGzs_fVMQ3f34w) | AI前线 | AI |
-| 5 | [增强资本市场内在稳定性，更好服务高质量发展](https://mp.weixin.qq.com/s/Sh7hmFvSH-AbFEYWXNBmZw) | 财经杂志 | 其他 |
+| 1 | [🧠2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景](https://juejin.cn/post/7712561672912896027) | juejin | AI |
+| 2 | [没有AI，我根本不知道同事有多苦](https://juejin.cn/post/7712759106054668324) | juejin | AI |
+| 3 | [我写的 12 个 AI Skill，三个月后 8 个在吃空饷](https://juejin.cn/post/7712307777096007720) | juejin | AI |
+| 4 | [给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮](https://juejin.cn/post/7712756337687871514) | juejin | AI |
+| 5 | [Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活](https://juejin.cn/post/7712535963520892938) | juejin | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [起薪3OK的高薪AI产品经理，O经验如何快速转型入行?](https://mp.weixin.qq.com/s/ricv-pXkyOiRS30wLe8CyQ) | 人人都是产品经理 | AI |
-| 2 | [一场代码大迁徙：Anthropic如何用Agent改造软件生产流程](https://mp.weixin.qq.com/s/zwBYvAA11ZXCpfvDVIxn3Q) | 华尔街见闻 | AI |
+| 1 | [需求做完了，经验归零了：Agent 真正缺的是第二条闭环](https://juejin.cn/post/7712284408648450083) | juejin | AI |
+| 2 | [研究生如何用 AI 辅助完成一篇综述：我的科研写作工具与实践经验](https://sspai.com/post/118153) | sspai | AI/认知 |
 | 3 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
-| 4 | [研究生如何用 AI 辅助完成一篇综述：我的科研写作工具与实践经验](https://sspai.com/post/118153) | sspai | AI/认知 |
-| 5 | [需求做完了，经验归零了：Agent 真正缺的是第二条闭环](https://juejin.cn/post/7712284408648450083) | juejin | AI |
+| 4 | [起薪3OK的高薪AI产品经理，O经验如何快速转型入行?](https://mp.weixin.qq.com/s/ricv-pXkyOiRS30wLe8CyQ) | 人人都是产品经理 | AI |
+| 5 | [一场代码大迁徙：Anthropic如何用Agent改造软件生产流程](https://mp.weixin.qq.com/s/zwBYvAA11ZXCpfvDVIxn3Q) | 华尔街见闻 | AI |
 
-> 共 10 条，以上为 TOP 5。
+> 共 8 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [ClaudeCode新模式来了！不换模型，Token消耗最高砍掉77%](https://mp.weixin.qq.com/s/hJ4Z2itcOtuJw-DLaS2k1g) | AI前线 | AI |
-| 2 | [给AI 机房搭个模拟实验室，国产系统级仿真平台开源了](https://mp.weixin.qq.com/s/pJNFTjaS82Oq3XAG86RkTw) | GitHubDaily | AI |
-| 3 | [OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是...](https://mp.weixin.qq.com/s/xGGXZ5tJVxTgWzlqBAba6Q) | 爱范儿 | AI |
-| 4 | [奥特曼宣布：OpenAI推出隐私推理！GPT-6.2修正额度错误，开发者却怒了](https://mp.weixin.qq.com/s/FeuZHAI29QW3u9JTGT1-xw) | 新智元 | AI |
-| 5 | [刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开](https://mp.weixin.qq.com/s/-CexkP0kdlqY0-CAyb8f1g) | 量子位 | AI |
+| 1 | [Cloudflare 推出 Search for Agents：一键给网站加上面向智能体的搜索接口（全文转译 + 评论）](https://juejin.cn/post/7712359514977255465) | juejin | AI |
+| 2 | [T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争](https://juejin.cn/post/7712807993284640803) | juejin | AI |
+| 3 | [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310) | sspai | AI |
+| 4 | [NYT Warns Photographers Not To Update Photoshop Over AI Features](https://news.slashdot.org/story/26/11/26/041231/nyt-warns-photographers-not-to-update-photoshop-over-ai-features) | Slashdot | AI |
+| 5 | [9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化](https://www.36kr.com/p/4088718976268932) | 36氪 · 24小时热榜 | AI |
 
-> 共 28 条，以上为 TOP 5。
+> 共 31 条，以上为 TOP 5。
 
 ---
 
@@ -52,13 +52,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [200亿美元...史上最贵AI自媒体](https://mp.weixin.qq.com/s/IV9C_BjaI2cjA32mXc1Y-Q) | 量子位 | AI/IP |
+| 1 | [什么？我的官网最近流量异常增加？](https://juejin.cn/post/7712029276431056938) | juejin | IP |
 | 2 | [workbuddy可以操控电脑！真的太省心了，AI博主利器啊](https://juejin.cn/post/7710647322555760691) | 掘金 · 人工智能本周最热 | AI/IP |
-| 3 | [为了抵御短视频平台上的保健品推广，我做了它](https://sspai.com/post/113866) | 少数派 · #应用推荐 | IP |
-| 4 | [反对派称，缅甸军方对一所乡村学校发动空袭，造成至少30人死亡](https://reut.rs/4CrJMGr) | reut.rs | 回乡 |
-| 5 | [“影响力”之下：创作者营销如何颠覆了广告业](https://www.theguardian.com/media/2026/nov/28/influencer-marketing-advertising-brands-millions-followers-social-media) | www.theguardian.com | IP |
+| 3 | [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html) | 量子位 · 每日最新 | AI/IP |
+| 4 | [为了抵御短视频平台上的保健品推广，我做了它](https://sspai.com/post/113866) | 少数派 · #应用推荐 | IP |
+| 5 | [反对派称，缅甸军方对一所乡村学校发动空袭，造成至少30人死亡](https://reut.rs/4CrJMGr) | reut.rs | 回乡 |
 
-> 共 9 条，以上为 TOP 5。
+> 共 7 条，以上为 TOP 5。
 
 ---
 
@@ -81,8 +81,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-11-28T22:15:46.969Z
-- **总资讯数**：3839 条原始 → 557 条筛选后
+- **聚合时间**：2026-11-29T04:05:17.227Z
+- **总资讯数**：3766 条原始 → 525 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
