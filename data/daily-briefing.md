@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Codex Pricing: Pro has unlimited 5.6 usage](https://chatgpt.com/codex/pricing) | Hacker News | 其他 |
-| 2 | [Gemini 4 Argon (High): Intelligence, Performance and Price Analysis](https://artificialanalysis.ai/models/gemini-4-argon) | Hacker News | AI |
-| 3 | [Anthropic's IPO Prospectus Is a Fucking Doozy](https://daringfireball.net/linked/2026/09/30/reuters-anthropic-ipo-prospectus) | Hacker News | AI |
-| 4 | [Functional Ultrasound Imaging from Scratch](https://www.neuroai.science/p/functional-ultrasound-imaging-from) | Hacker News | 人文 |
-| 5 | [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon) | Hacker News | AI |
+| 1 | [英伟达暂停向东南亚四国出货服务器；DeepSeek新增增值电信业务；..](https://mp.weixin.qq.com/s/MJNfzBQMAmATpd9OnEE82g) | AI前线 | AI |
+| 2 | [多放三天秋假，酒店业红利来了，压力也来了](https://mp.weixin.qq.com/s/2AsrklVZm-jNh4QtF64Njw) | 财经杂志 | 情感 |
+| 3 | [从传统中认识中西差异|《财经》书摘](https://mp.weixin.qq.com/s/u9Lkv1UybrXf5U3W-QoC2Q) | 财经杂志 | 其他 |
+| 4 | [当年吹过的牛，居然被AI实现了？](https://mp.weixin.qq.com/s/Bzg-lJK1Odg4bw3IriebiQ) | 人人都是产品经理 | AI |
+| 5 | [张一鸣的红果，把网易也逼急了！](https://mp.weixin.qq.com/s/diy00e1whMoIgXTy9hIS-A) | 人人都是产品经理 | 其他 |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,11 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [How to use Just the Browser to remove Chrome's AI features](https://www.androidpolice.com/i-got-rid-of-all-of-googles-bloat-and-tracking-in-chrome-with-one-nifty-extension) | Android Police | AI |
-| 2 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
-| 3 | [研究生如何用 AI 辅助完成一篇综述：我的科研写作工具与实践经验](https://sspai.com/post/118153) | sspai | AI/认知 |
-| 4 | [起薪3OK的高薪AI产品经理，O经验如何快速转型入行?](https://mp.weixin.qq.com/s/ricv-pXkyOiRS30wLe8CyQ) | 人人都是产品经理 | AI |
-| 5 | [一场代码大迁徙：Anthropic如何用Agent改造软件生产流程](https://mp.weixin.qq.com/s/zwBYvAA11ZXCpfvDVIxn3Q) | 华尔街见闻 | AI |
+| 1 | [写给产品经理：如何用AI来做团队的](https://mp.weixin.qq.com/s/HaJJ9H7r6J_C_UNANsApkA) | 人人都是产品经理 | AI |
+| 2 | [How to use Gemini on Apple's CarPlay](https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay) | Engadget | AI |
+| 3 | [Abilene builders tell CNBC AI data centres are luring away their workers](https://thenextweb.com/news/abilene-builders-tell-cnbc-ai-data-centres-are-luring-away-their-workers) | The Next Web | AI |
+| 4 | [How to use Just the Browser to remove Chrome's AI features](https://www.androidpolice.com/i-got-rid-of-all-of-googles-bloat-and-tracking-in-chrome-with-one-nifty-extension) | Android Police | AI |
+| 5 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
+
+> 共 6 条，以上为 TOP 5。
 
 ---
 
@@ -36,11 +38,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)](https://www.techmeme.com/261129/p2) | Techmeme | AI |
-| 2 | [全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了](https://www.36kr.com/p/4089344380655237) | 36氪 · 24小时热榜 | AI |
-| 3 | [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310) | 少数派 · #应用推荐 | AI |
-| 4 | [阿里开源的AI代码审查工具，GitHub 52.1K+ star，阿里内部用了两年](https://juejin.cn/post/7711283330075377698) | 掘金 · 人工智能本周最热 | AI |
-| 5 | [实测 10 个前端 UI 生成开源 Skill｜AI 输出直达上线标准](https://juejin.cn/post/7712021656399462415) | 掘金 · 人工智能本周最热 | AI/认知 |
+| 1 | [给AI机房搭个模拟实验室，国产系统级仿真平台开源了](https://mp.weixin.qq.com/s/pJNFTjaS82Oq3XAG86RkTw) | GitHubDaily | AI |
+| 2 | [ClaudeCode新模式来了！不换模型，Token消耗最高砍掉77%](https://mp.weixin.qq.com/s/CQJO6zXSIEzKtm0XlazKvQ) | InfoQ | AI |
+| 3 | [AI的下一个数学突破会是密码学的噩梦吗？](https://mp.weixin.qq.com/s/VxVzi8YmJWEwoBYXjSCs7w) | DeepTech深科技 | AI |
+| 4 | [Anthropic联创发文：2033年人类沦为AI翻译官！马斯克：奇点已经来了](https://mp.weixin.qq.com/s/QHpaHktvMJ9QPFp_GnnGSg) | 新智元 | AI |
+| 5 | [“AI股神”167页内部信曝光：A社之外，皆为输家](https://mp.weixin.qq.com/s/vstVFZSsmX_16HSeMp1tBg) | 量子位 | AI |
 
 > 共 30 条，以上为 TOP 5。
 
@@ -50,7 +52,8 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html) | 量子位 · 每日最新 | AI/IP |
+| 1 | [从流量榜到支出榜，哪些消费级AI在「名利双收」?](https://mp.weixin.qq.com/s/X_gUnOJGbru-7MRwh4whtw) | 机器之心 | AI/IP |
+| 2 | [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html) | 量子位 · 每日最新 | AI/IP |
 
 ---
 
@@ -58,7 +61,7 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏](https://www.36kr.com/p/4090203030649479) | 36氪 · 24小时热榜 | AI/变现 |
+| 1 | [Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏](https://mp.weixin.qq.com/s/sEvxJPObad-Da6BHav3sYQ) | 新智元 | AI/变现 |
 | 2 | [别急着做老好人：宜人性和收入负相关，但底](https://mp.weixin.qq.com/s/Sw7wPFlFDWVHwv3fj2Lb5w) | warfalcon | 变现 |
 | 3 | [别急着做老好人：宜人性和收入负相关，但底线不是没脾气](https://mp.weixin.qq.com/s/DAr3zhkeYjujmOlpXQmkvA) | warfalcon | 变现 |
 
@@ -72,8 +75,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-11-29T14:37:34.948Z
-- **总资讯数**：3507 条原始 → 464 条筛选后
+- **聚合时间**：2026-11-29T22:18:00.347Z
+- **总资讯数**：3484 条原始 → 471 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
