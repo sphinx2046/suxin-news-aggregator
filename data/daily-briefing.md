@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数](https://aiera.com.cn/asi-post.html?id=125881) | 新智元 | AI |
-| 2 | [人均套现2.8亿美元！Anthropic七位联创被曝：IPO当天套现近20亿美元](https://aiera.com.cn/asi-post.html?id=125840) | 新智元 | AI |
-| 3 | [马斯克下场炮轰！Claude被曝投毒AI科研，官方辟谣大翻车](https://aiera.com.cn/asi-post.html?id=125826) | 新智元 | AI |
-| 4 | [Anthropic拆毁数百万本纸书喂AI：人类知识，机器真造不出来？](https://aiera.com.cn/asi-post.html?id=125805) | 新智元 | AI |
-| 5 | [全球AI数学大会战！48小时攻破2400道难题，幕后竟是18岁少年](https://aiera.com.cn/asi-post.html?id=125791) | 新智元 | AI |
+| 1 | [Codex Pricing: Pro has unlimited 5.6 usage](https://chatgpt.com/codex/pricing) | Hacker News | 其他 |
+| 2 | [Gemini 4 Argon (High): Intelligence, Performance and Price Analysis](https://artificialanalysis.ai/models/gemini-4-argon) | Hacker News | AI |
+| 3 | [Anthropic's IPO Prospectus Is a Fucking Doozy](https://daringfireball.net/linked/2026/09/30/reuters-anthropic-ipo-prospectus) | Hacker News | AI |
+| 4 | [Functional Ultrasound Imaging from Scratch](https://www.neuroai.science/p/functional-ultrasound-imaging-from) | Hacker News | 人文 |
+| 5 | [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon) | Hacker News | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码](https://juejin.cn/post/7713045905700995123) | juejin | AI |
-| 2 | [研究生如何用 AI 辅助完成一篇综述：我的科研写作工具与实践经验](https://sspai.com/post/118153) | sspai | AI/认知 |
-| 3 | [How to use Gemini on Apple's CarPlay](https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay) | Engadget | AI |
-| 4 | [Abilene builders tell CNBC AI data centres are luring away their workers](https://thenextweb.com/news/abilene-builders-tell-cnbc-ai-data-centres-are-luring-away-their-workers) | The Next Web | AI |
-| 5 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
+| 1 | [This startup uses AI to predict building and bridge collapses from space](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space) | TechCrunch | AI |
+| 2 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
+| 3 | [技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码](https://juejin.cn/post/7713045905700995123) | juejin | AI |
+| 4 | [How to Organize Your Notes With AI (Without the manual work)](https://medium.com/@pelejareny65/how-to-organize-your-notes-with-ai-without-the-manual-work-0ee06dbcc583?source=rss------note_taking-5) | Medium · Note Taking | AI |
+| 5 | [Your Notes Already Know the Answer — This Agent Builds the Map](https://sheila-rose.medium.com/your-notes-already-know-the-answer-this-agent-builds-the-map-67a12e9e3c86?source=rss------note_taking-5) | Medium · Note Taking | AI |
 
-> 共 7 条，以上为 TOP 5。
+> 共 6 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Anthropic联创发文：2033年人类沦为AI翻译官！马斯克：奇点已经来了](https://aiera.com.cn/asi-post.html?id=125754) | 新智元 | AI |
-| 2 | [T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争](https://juejin.cn/post/7712807993284640803) | juejin | AI |
-| 3 | [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310) | sspai | AI |
-| 4 | [Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)](https://www.techmeme.com/261129/p10) | Techmeme | AI |
-| 5 | [全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了](https://www.36kr.com/p/4089344380655237) | 36氪 · 24小时热榜 | AI |
+| 1 | [Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft](https://tech.slashdot.org/story/26/11/30/095239/amazon-unveils-ai-powered-word-processing-and-spreadsheet-apps-to-challenge-microsoft) | Slashdot | AI |
+| 2 | [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides) | The Verge | AI |
+| 3 | [Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google) | TechCrunch | AI |
+| 4 | [Anthropic plans post-quantum encryption announcement, Reuters reports](https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement) | The Next Web | AI |
+| 5 | [Altair Semiconductor raises $100M to put 5G modems in AI glasses](https://thenextweb.com/news/altair-semiconductor-100m-series-a-5g-modem-ai-glasses) | The Next Web | AI |
 
-> 共 30 条，以上为 TOP 5。
+> 共 45 条，以上为 TOP 5。
 
 ---
 
@@ -72,8 +72,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-11-30T04:39:08.775Z
-- **总资讯数**：3536 条原始 → 471 条筛选后
+- **聚合时间**：2026-11-30T17:31:03.580Z
+- **总资讯数**：3540 条原始 → 498 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
