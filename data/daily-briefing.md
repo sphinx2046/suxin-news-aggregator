@@ -1,4 +1,4 @@
-# 素心拾穗 · 每日情报 · 2026-11-30（周一）
+# 素心拾穗 · 每日情报 · 2026-12-01（周二）
 
 > 主攻：素心拾穗（践行记录） | 辅：路边放映日记 | 素心观禅暂停
 
@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Codex Pricing: Pro has unlimited 5.6 usage](https://chatgpt.com/codex/pricing) | Hacker News | 其他 |
-| 2 | [Gemini 4 Argon (High): Intelligence, Performance and Price Analysis](https://artificialanalysis.ai/models/gemini-4-argon) | Hacker News | AI |
-| 3 | [Anthropic's IPO Prospectus Is a Fucking Doozy](https://daringfireball.net/linked/2026/09/30/reuters-anthropic-ipo-prospectus) | Hacker News | AI |
-| 4 | [Functional Ultrasound Imaging from Scratch](https://www.neuroai.science/p/functional-ultrasound-imaging-from) | Hacker News | 人文 |
-| 5 | [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon) | Hacker News | AI |
+| 1 | [仅隔9天，AI再破全实域广义黎曼猜想！00后华人带队再辟菲奖难题新路](https://aiera.com.cn/asi-post.html?id=126013) | 新智元 | AI |
+| 2 | [科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研](https://aiera.com.cn/asi-post.html?id=125957) | 新智元 | AI |
+| 3 | [真人账号被谷歌当机器人封了！谷歌承认判错，皮查伊亲自出面](https://aiera.com.cn/asi-post.html?id=125929) | 新智元 | 其他 |
+| 4 | [央视重磅报道！高交会杀出神秘黑盒，让AI彻底征服深海](https://aiera.com.cn/asi-post.html?id=125905) | 新智元 | AI |
+| 5 | [Codex Pricing: Pro has unlimited 5.6 usage](https://chatgpt.com/codex/pricing) | Hacker News | 其他 |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [This startup uses AI to predict building and bridge collapses from space](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space) | TechCrunch | AI |
-| 2 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
-| 3 | [技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码](https://juejin.cn/post/7713045905700995123) | juejin | AI |
-| 4 | [How to Organize Your Notes With AI (Without the manual work)](https://medium.com/@pelejareny65/how-to-organize-your-notes-with-ai-without-the-manual-work-0ee06dbcc583?source=rss------note_taking-5) | Medium · Note Taking | AI |
-| 5 | [Your Notes Already Know the Answer — This Agent Builds the Map](https://sheila-rose.medium.com/your-notes-already-know-the-answer-this-agent-builds-the-map-67a12e9e3c86?source=rss------note_taking-5) | Medium · Note Taking | AI |
+| 1 | [The hardest part of building with AI starts after production](https://thenextweb.com/news/building-with-ai-after-production-procesio) | The Next Web | AI |
+| 2 | [Core Scientific says it has secured a $1.1B bridge loan to finance its data center buildout, as elevated yields on AI debt narrow long-term financing options (Gowri Gurumurthy/Bloomberg)](https://www.techmeme.com/261130/p55) | Techmeme | AI |
+| 3 | [SpaceX将Cursor更名为Grok Build，推进其在AI编程领域的布局 / SpaceX rebrands Cursor as Grok Build in its push to own AI coding](https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11) | Business Insider | AI |
+| 4 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
+| 5 | [马斯克整合 AI 版图：Cursor 更名 Grok Build，智能体窗口提速 3 倍](https://www.aibase.com/news/32623) | AIbase | AI |
 
-> 共 6 条，以上为 TOP 5。
+> 共 13 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft](https://tech.slashdot.org/story/26/11/30/095239/amazon-unveils-ai-powered-word-processing-and-spreadsheet-apps-to-challenge-microsoft) | Slashdot | AI |
-| 2 | [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides) | The Verge | AI |
-| 3 | [Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google) | TechCrunch | AI |
-| 4 | [Anthropic plans post-quantum encryption announcement, Reuters reports](https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement) | The Next Web | AI |
-| 5 | [Altair Semiconductor raises $100M to put 5G modems in AI glasses](https://thenextweb.com/news/altair-semiconductor-100m-series-a-5g-modem-ai-glasses) | The Next Web | AI |
+| 1 | [全球首个「改歌」AI来了！清华北大团队出手，终结疯狂抽卡](https://aiera.com.cn/asi-post.html?id=125946) | 新智元 | AI |
+| 2 | [唯一受邀！中国黑马横空出世，全球首个能造实物大模型来了](https://aiera.com.cn/asi-post.html?id=125920) | 新智元 | AI |
+| 3 | [Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft](https://tech.slashdot.org/story/26/11/30/095239/amazon-unveils-ai-powered-word-processing-and-spreadsheet-apps-to-challenge-microsoft) | Slashdot | AI |
+| 4 | [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides) | The Verge | AI |
+| 5 | [Reonic raises €40M to put AI agents to work for installers](https://thenextweb.com/news/reonic-40m-series-b-ai-installers) | The Next Web | AI |
 
-> 共 45 条，以上为 TOP 5。
+> 共 64 条，以上为 TOP 5。
 
 ---
 
@@ -52,7 +52,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [从流量榜到支出榜，哪些消费级AI在「名利双收」?](https://mp.weixin.qq.com/s/X_gUnOJGbru-7MRwh4whtw) | 机器之心 | AI/IP |
+| 1 | [GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者](https://aiera.com.cn/asi-post.html?id=126042) | 新智元 | AI/IP |
+| 2 | ['人们早已把那里描绘成一座黄金国'：内容创作者为何前往布基纳法索 - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HZXBxcENZYkcwQmxPNG5uY0xlVkxidEV2U01Bc1dyM1JfeFk3Nm9vc3VlMXZ3TTlTcnlBTDR5eGFNUngyRzlKb3g2UE9TRHJNNlRtZ1c3VmpmYU0?oc=5&hl=en-US&gl=US&ceid=US%3Aen) | news.google.com | IP |
+| 3 | [“人们早已把那里描绘成黄金国”：内容创作者为何前往布基纳法索](https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss) | www.bbc.co.uk | IP |
+| 4 | [LiteLLM Rust 与 Bifrost：哪款 AI 网关能够应对生产流量？](https://dev.to/hadil/litellm-rust-vs-bifrost-which-ai-gateway-can-handle-production-traffic-50n0) | dev.to | AI/IP |
+| 5 | [给女儿做间“会跑”的屋子：“抠门老爸”的手艺被83万粉丝看见](https://mp.weixin.qq.com/s/mG5_v4Oi_w1Kguvh9HmU3g) | 三联生活周刊 | IP/情感 |
+
+> 共 7 条，以上为 TOP 5。
 
 ---
 
@@ -60,7 +66,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏](https://aiera.com.cn/asi-post.html?id=125869) | 新智元 | AI/变现 |
+| 1 | [特朗普总统签署新的社会保障法，这对你的退休收入意味着什么 - Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/president-trump-signs-social-security-210801335.html) | finance.yahoo.com | 变现 |
+| 2 | [揭秘我作为纽约市歌剧演唱家的28,800美元收入](https://www.businessinsider.com/opera-singer-street-performer-income-budget-new-york-city-2026-11) | www.businessinsider.com | 变现 |
+| 3 | [Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏](https://aiera.com.cn/asi-post.html?id=125869) | 新智元 | AI/变现 |
 
 ---
 
@@ -72,8 +80,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-11-30T17:31:03.580Z
-- **总资讯数**：3540 条原始 → 498 条筛选后
+- **聚合时间**：2026-12-01T07:57:17.343Z
+- **总资讯数**：4243 条原始 → 756 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
