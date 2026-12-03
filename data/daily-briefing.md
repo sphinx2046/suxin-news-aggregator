@@ -1,4 +1,4 @@
-# 素心拾穗 · 每日情报 · 2026-12-02（周三）
+# 素心拾穗 · 每日情报 · 2026-12-03（周四）
 
 > 主攻：素心拾穗（践行记录） | 辅：路边放映日记 | 素心观禅暂停
 
@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0](https://aiera.com.cn/asi-post.html?id=126195) | 新智元 | AI |
-| 2 | [Meta Muse之后，Personal Agent迎来架构分岔](https://aiera.com.cn/asi-post.html?id=126185) | 新智元 | AI |
-| 3 | [DeepMind新任首席官承认：Gemini忽然变强，因为RSI已成真！](https://aiera.com.cn/asi-post.html?id=126181) | 新智元 | AI |
-| 4 | [突发，Anthropic急踩刹车！下一代模型推迟训练](https://aiera.com.cn/asi-post.html?id=126167) | 新智元 | AI |
-| 5 | [ChatGPT四周年，奥特曼急踩超级智能刹车！](https://aiera.com.cn/asi-post.html?id=126154) | 新智元 | AI |
+| 1 | [比黎曼猜想更轰动？！OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」](https://aiera.com.cn/asi-post.html?id=126395) | 新智元 | AI |
+| 2 | [刚刚，OpenAI全新GPT-6.2登场！](https://aiera.com.cn/asi-post.html?id=126375) | 新智元 | AI |
+| 3 | [双杀GPT-Live！中国语音交互AI冲进AA榜单前列，清华团队新作](https://aiera.com.cn/asi-post.html?id=126357) | 新智元 | AI |
+| 4 | [96岁巴菲特陨落！他说AI像核武器，却在临终前重仓谷歌苹果](https://aiera.com.cn/asi-post.html?id=126343) | 新智元 | AI |
+| 5 | [阿里重磅祭出QBot，一键拉起整支AI团队！一群AI自主接力干活](https://aiera.com.cn/asi-post.html?id=126330) | 新智元 | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [SpaceX renames Cursor as Grok Build and rewrites its agent window](https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window) | The Next Web | AI |
-| 2 | [Gemini's shutdowns and renames convinced me to keep my workflows off Google's AI](https://www.androidpolice.com/geminis-shutdowns-and-renames-convinced-me-to-keep-my-workflows-off-google-ai) | Android Police | AI |
-| 3 | [I had Gemini and Claude build me a Chrome new tab dashboard](https://www.androidpolice.com/had-gemini-claude-build-chrome-extension-i-get-more-done-daily) | Android Police | AI |
-| 4 | [‘We're building the foundation for the agentic era’: AWS CEO Matt Garman explains how your business can cope with a technology AI landscape “changing faster than we've ever seen before”](https://www.techradar.com/pro/were-building-the-foundation-for-the-agentic-era-aws-ceo-matt-garman-explains-how-your-business-can-cope-with-a-technology-ai-landscape-changing-faster-than-weve-ever-seen-before) | TechRadar | AI |
-| 5 | [Antigravity 保姆级实战教程，从 0 到 1 万字干货！](https://juejin.cn/post/7712366780576038962) | 掘金 · 人工智能本周最热 | AI |
+| 1 | [这 6 个 Gemini 命令，真给我用爽了](https://juejin.cn/post/7713952547741138987) | juejin | AI |
+| 2 | [Novarc and Valstad team up to bring AI welding robots to US shipbuilding](https://thenextweb.com/news/novarc-valstad-welding-ai-shipbuilding-robots-mou) | The Next Web | AI |
+| 3 | [I used ChatGPT on Android to process my construction data; here's how it changed my workflow](https://www.androidpolice.com/i-used-chatgpt-on-android-to-process-my-construction-data-heres-how-it-changed-my-workflow) | Android Police | AI |
+| 4 | [OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor (Carlos Méndez/Reuters)](https://www.techmeme.com/261202/p44) | Techmeme | AI |
+| 5 | [Narrative, which builds AI agents to help banks handle compliance reviews, comes out of stealth with $30M in funding, including a $25M Series A led by Threshold (Ryan Lawler/Axios)](https://www.techmeme.com/261202/p42) | Techmeme | AI |
 
-> 共 13 条，以上为 TOP 5。
+> 共 18 条，以上为 TOP 5。
 
 ---
 
@@ -38,11 +38,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [刚刚，百度开源秒登全球趋势榜！前DeepSeek大神又出神作](https://aiera.com.cn/asi-post.html?id=126066) | 新智元 | AI |
-| 2 | [AI data startup Eon raises $250M at $7B valuation](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation) | TechCrunch | AI |
-| 3 | [Metas Muse Charm AI wearable launches for $299. Can it succeed where others failed?](https://mashable.com/tech/meta-muse-charm-available-now) | Mashable | AI |
-| 4 | [Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters](https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo) | Mashable | AI |
-| 5 | [FBI launches Countershift to help firms fight faster AI cyberattacks](https://thenextweb.com/news/fbi-countershift-campaign-ai-cyberattacks) | The Next Web | AI |
+| 1 | [掘金AI用量迎来重大更新!全新AI用量](https://juejin.cn/post/7713760071533101107) | juejin | AI |
+| 2 | [别只会用 Playwright、Appium了？这 8 款开源 AI 自动化工具实测推荐！](https://juejin.cn/post/7713831803769585679) | juejin | AI |
+| 3 | [App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) | sspai | AI |
+| 4 | [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310) | sspai | AI |
+| 5 | [AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend) | TechCrunch | AI |
 
 > 共 62 条，以上为 TOP 5。
 
@@ -52,8 +52,8 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者](https://www.qbitai.com/2026/12/514127.html) | 量子位 · 每日最新 | AI/IP |
-| 2 | [北京中产去河北县城，花100万买别墅过周末](https://mp.weixin.qq.com/s/m9a8t7cC0JFRJRaU2l1d3g) | 人物 | 回乡 |
+| 1 | [Scaling时代，快手短视频推荐也给出了最优解](https://mp.weixin.qq.com/s/uE9gDHWcjJQb7omIU9OkRw) | 机器之心 | IP |
+| 2 | [在县城教机器人干活，硅谷创业者和包工头成了同行](https://mp.weixin.qq.com/s/J7llVMWsrZjO7R5xxOUv-Q) | 晚点LatePost | 回乡 |
 
 ---
 
@@ -61,9 +61,7 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [随着 AI 重塑中国的创业格局，一人公司日渐兴起 - People's Daily Online](https://en.people.cn/n3/2026/1202/c90000-20525148.html) | en.people.cn | AI/变现 |
-| 2 | [一张账单的距离：AI公司从技术到收入还差什么](https://mp.weixin.qq.com/s/oRlVMIiNk4v6VusdAoKiBg) | 36氪Pro | AI/变现 |
-| 3 | [Ask HN: 哪些副业项目帮助你找到工作？](https://news.ycombinator.com/item?id=50717485) | news.ycombinator.com | 变现 |
+| 1 | [C3.ai转向新的C3 Code商业模式，撤回全年业绩预测](https://reut.rs/4f8ohjV) | reut.rs | AI/变现 |
 
 ---
 
@@ -75,8 +73,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-02T05:15:13.439Z
-- **总资讯数**：4172 条原始 → 683 条筛选后
+- **聚合时间**：2026-12-03T05:42:26.958Z
+- **总资讯数**：4181 条原始 → 716 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
