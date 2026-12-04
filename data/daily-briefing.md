@@ -1,4 +1,4 @@
-# 素心拾穗 · 每日情报 · 2026-12-03（周四）
+# 素心拾穗 · 每日情报 · 2026-12-04（周五）
 
 > 主攻：素心拾穗（践行记录） | 辅：路边放映日记 | 素心观禅暂停
 
@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [比黎曼猜想更轰动？！OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」](https://aiera.com.cn/asi-post.html?id=126395) | 新智元 | AI |
-| 2 | [刚刚，OpenAI全新GPT-6.2登场！](https://aiera.com.cn/asi-post.html?id=126375) | 新智元 | AI |
-| 3 | [双杀GPT-Live！中国语音交互AI冲进AA榜单前列，清华团队新作](https://aiera.com.cn/asi-post.html?id=126357) | 新智元 | AI |
-| 4 | [96岁巴菲特陨落！他说AI像核武器，却在临终前重仓谷歌苹果](https://aiera.com.cn/asi-post.html?id=126343) | 新智元 | AI |
-| 5 | [阿里重磅祭出QBot，一键拉起整支AI团队！一群AI自主接力干活](https://aiera.com.cn/asi-post.html?id=126330) | 新智元 | AI |
+| 1 | [AI改写数学史！Claude再破世纪难题，证伪不变子空间问题](https://aiera.com.cn/asi-post.html?id=126589) | 新智元 | AI |
+| 2 | [全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断](https://aiera.com.cn/asi-post.html?id=126573) | 新智元 | AI |
+| 3 | [比LoRA快100倍！世界快照模型统一上千个视觉任务](https://aiera.com.cn/asi-post.html?id=126543) | 新智元 | AI |
+| 4 | [年揽138篇三大AI顶会！港科大（广州）25位博导招全奖博士](https://aiera.com.cn/asi-post.html?id=126527) | 新智元 | AI |
+| 5 | [PICO震撼归来！Seedance Space视频模型同步登场](https://aiera.com.cn/asi-post.html?id=126472) | 新智元 | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [这 6 个 Gemini 命令，真给我用爽了](https://juejin.cn/post/7713952547741138987) | juejin | AI |
-| 2 | [Novarc and Valstad team up to bring AI welding robots to US shipbuilding](https://thenextweb.com/news/novarc-valstad-welding-ai-shipbuilding-robots-mou) | The Next Web | AI |
-| 3 | [I used ChatGPT on Android to process my construction data; here's how it changed my workflow](https://www.androidpolice.com/i-used-chatgpt-on-android-to-process-my-construction-data-heres-how-it-changed-my-workflow) | Android Police | AI |
-| 4 | [OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor (Carlos Méndez/Reuters)](https://www.techmeme.com/261202/p44) | Techmeme | AI |
-| 5 | [Narrative, which builds AI agents to help banks handle compliance reviews, comes out of stealth with $30M in funding, including a $25M Series A led by Threshold (Ryan Lawler/Axios)](https://www.techmeme.com/261202/p42) | Techmeme | AI |
+| 1 | [我辞去大科技公司的工作，投身 AI 创业 / I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) | Hacker News | AI |
+| 2 | [How to Understand the NSA’s and Big Tech’s AI Encryption Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings) | Wired | AI |
+| 3 | [独家｜字节Seed首次分享大模型技术思考和路线](https://www.36kr.com/p/4096279477109254) | 36氪 · 24小时热榜 | AI |
+| 4 | [突发：Anthropic、OpenAI等八大科技巨头罕见联合声明，HTTPS、SSH背后加密方法恐被破解](https://www.36kr.com/p/4096230457262848) | 36氪 · 24小时热榜 | AI |
+| 5 | [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669) | 少数派 · 热门文章 | AI |
 
-> 共 18 条，以上为 TOP 5。
+> 共 12 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [掘金AI用量迎来重大更新!全新AI用量](https://juejin.cn/post/7713760071533101107) | juejin | AI |
-| 2 | [别只会用 Playwright、Appium了？这 8 款开源 AI 自动化工具实测推荐！](https://juejin.cn/post/7713831803769585679) | juejin | AI |
-| 3 | [App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) | sspai | AI |
-| 4 | [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310) | sspai | AI |
-| 5 | [AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend) | TechCrunch | AI |
+| 1 | [谷歌全新Gemini 4来了！0.39秒反杀OpenAI](https://aiera.com.cn/asi-post.html?id=126607) | 新智元 | AI |
+| 2 | [中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半](https://aiera.com.cn/asi-post.html?id=126558) | 新智元 | AI |
+| 3 | [昇腾扛起3T大模型，国产芯上跑出开源「天花板」！MiniMax M4首发实测](https://aiera.com.cn/asi-post.html?id=126429) | 新智元 | AI |
+| 4 | [Anthropic 和 OpenAI 同时宣布：放慢下一代模型的训练](https://juejin.cn/post/7714488902112182323) | juejin | AI |
+| 5 | [Method Security raises $140M at a $1.4B valuation to scale AI cyber defence](https://thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil) | The Next Web | AI |
 
-> 共 62 条，以上为 TOP 5。
+> 共 58 条，以上为 TOP 5。
 
 ---
 
@@ -52,8 +52,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Scaling时代，快手短视频推荐也给出了最优解](https://mp.weixin.qq.com/s/uE9gDHWcjJQb7omIU9OkRw) | 机器之心 | IP |
-| 2 | [在县城教机器人干活，硅谷创业者和包工头成了同行](https://mp.weixin.qq.com/s/J7llVMWsrZjO7R5xxOUv-Q) | 晚点LatePost | 回乡 |
+| 1 | [🏆 抖音兴趣卡全面开放——做兴趣卡获百万流量](https://juejin.cn/post/7714549212150792232) | juejin | IP |
+| 2 | [拼多多「免费送货入村」满一年乡村市场投入初见成效](https://mp.weixin.qq.com/s/ptQ0q8x8B96yL9sJU2-TZQ) | 极客公园 | 回乡 |
+| 3 | [北京中产去河北县城，花100万买别墅过周末](https://mp.weixin.qq.com/s/XJ33I4SUmor9OpgI-c5TTw) | 36氪 | 回乡 |
 
 ---
 
@@ -61,7 +62,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [C3.ai转向新的C3 Code商业模式，撤回全年业绩预测](https://reut.rs/4f8ohjV) | reut.rs | AI/变现 |
+| 1 | [一人公司用 FastAPI+Vue3 搭工作台，我把 5 个阶段跑通了](https://juejin.cn/post/7714718621200908338) | juejin | 变现 |
+| 2 | [市场综述：对人工智能收入的担忧拖累股市，债券上涨](https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates) | www.bloomberg.com | AI/变现 |
+| 3 | [AI正在改变保险业的赚钱逻辑](https://mp.weixin.qq.com/s/3cNC_LUpI2WpzjTo5-1JEg) | 虎嗅App | AI/变现 |
+| 4 | [快讯：Huang就新加坡收入变化作出不准确证词](https://on.wsj.com/3W2kgXS) | on.wsj.com | 变现 |
+| 5 | [Ask HN: 自由职业程序员——你们正转向哪个方向？](https://news.ycombinator.com/item?id=50748198) | news.ycombinator.com | 变现 |
 
 ---
 
@@ -73,8 +78,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-03T05:42:26.958Z
-- **总资讯数**：4181 条原始 → 716 条筛选后
+- **聚合时间**：2026-12-04T06:25:33.416Z
+- **总资讯数**：4219 条原始 → 709 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
