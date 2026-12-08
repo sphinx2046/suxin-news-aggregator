@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回](https://aiera.com.cn/asi-post.html?id=127157) | 新智元 | AI |
-| 2 | [哈佛「刀尖考场」放榜！中国AI力压微软、谷歌，包揽四项冠军](https://aiera.com.cn/asi-post.html?id=127132) | 新智元 | AI |
-| 3 | [中国AI被美国榜单坑惨了！换张中国考卷，千问、Kimi排名当场反转](https://aiera.com.cn/asi-post.html?id=127066) | 新智元 | AI |
-| 4 | [Agent日常任务靠得住吗？斯坦福实测23款，最强只能完成一半](https://aiera.com.cn/asi-post.html?id=127051) | 新智元 | AI |
-| 5 | [下牌桌](https://mp.weixin.qq.com/s/yMAcRL3EM5VPkj7Rq3W5fA) | 产品犬舍 | 其他 |
+| 1 | [Agnost AI 进行评估 / Evals by Agnost AI](https://www.producthunt.com/products/agnost-ai) | producthunt | AI |
+| 2 | [AXL 网络研讨会 AI 技能 / Webinar AI Skill by AXL](https://www.producthunt.com/products/axl-2) | producthunt | AI |
+| 3 | [Trigger.dev：代理可观察性 / Trigger.dev: Agent observability](https://www.producthunt.com/products/trigger-dev) | producthunt | AI |
+| 4 | [AdFusion人工智能 / AdFusion AI](https://www.producthunt.com/products/adfusion-ai) | producthunt | AI |
+| 5 | [redu.cloud 沙箱 / redu.cloud Sandboxes](https://www.producthunt.com/products/redu-cloud) | producthunt | 其他 |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [你的野心，才是 Agent 的瓶颈|Claude Code工程师万字长文分享](https://mp.weixin.qq.com/s/Q4AVRS7NrzF750X7qhxxZA) | 夕小瑶科技说 | AI |
-| 2 | [AI产品经理成长指南.pdf](https://mp.weixin.qq.com/s/YXjBhmCOMdkVRicQlEpT4w) | 人人都是产品经理 | AI/认知 |
-| 3 | [「阴升阳降」不符合物理常识？我用一台热虹吸做了个可拆解的 3D 模型](https://juejin.cn/post/7715488465362059318) | juejin | AI |
-| 4 | [删掉 1800 行编排代码后，我用 Agent-Native + 薄 AOP 重写了内容工作台](https://juejin.cn/post/7715391159489265664) | juejin | AI |
-| 5 | [WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台](https://juejin.cn/post/7715492239975350307) | juejin | AI |
+| 1 | [我将 Spotify 连接到 Gemini 以播放歌词和情绪模糊的歌曲，但它无法构建播放列表 / I connected Spotify to Gemini to play songs from vague lyrics and moods, but it can't build playlists](https://www.androidpolice.com/connected-spotify-gemini-play-songs-from-lyrics-moods) | Android Police | AI |
+| 2 | [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669) | 少数派 · 热门文章 | AI |
+| 3 | [SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图](https://juejin.cn/post/7714541774019067930) | 掘金 · 人工智能本周最热 | AI |
+| 4 | [MiniMaxM4不用试了，已经用不起了！](https://juejin.cn/post/7715067232682770474) | 掘金 · 人工智能本周最热 | AI |
+| 5 | [「阴升阳降」不符合物理常识？我用一台热虹吸做了个可拆解的 3D 模型](https://juejin.cn/post/7715488465362059318) | 掘金 · 人工智能本周最热 | AI |
 
-> 共 16 条，以上为 TOP 5。
+> 共 13 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [GPT-6.3大量灰测流出，OpenAI回来了！](https://aiera.com.cn/asi-post.html?id=127111) | 新智元 | AI |
-| 2 | [Anthropic CEO最新暴论：全球AI都该一起踩刹车！](https://aiera.com.cn/asi-post.html?id=127039) | 新智元 | AI |
-| 3 | [用固态硬盘挑战HBM，吞吐反超39%！MiniMax开源推理存储引..](https://mp.weixin.qq.com/s/RjtUlFilMCB5-3hDdeKJtQ) | AI前线 | AI |
-| 4 | [AI功能灰度上线，真不是拨个开关那么简单](https://mp.weixin.qq.com/s/tWOTamyb2CB3cllihzX28Q) | 人人都是产品经理 | AI |
-| 5 | [一个被身份证认证逼出来的开源项目：AI 辅助开发实战](https://juejin.cn/post/7715821520794615818) | juejin | AI |
+| 1 | [AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开](https://aiera.com.cn/asi-post.html?id=127159) | 新智元 | AI |
+| 2 | [White Circle 筹集 6000 万美元用于实时监督 AI 代理 / White Circle raises $60M to supervise AI agents in real time](https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision) | The Next Web | AI |
+| 3 | [White Circle 正在为红队目标模型开发独立的人工智能监控层，以 5 亿美元的估值筹集了由 DST Global 领投的 6000 万美元 A 轮融资（Isabella Ward/Wired） / White Circle, which is developing an independent AI supervisory layer to red-team target models, raised a $60M Series A led by DST Global at a $500M valuation (Isabella Ward/Wired)](https://www.techmeme.com/261208/p12) | Techmeme | AI |
+| 4 | [看看 Utopai Studios，该公司在 10 月份以 10 亿美元的估值筹集了 6000 万美元，并将其 Utopai X AI 视频生成模型与人类创意人员相结合来制作电影（综艺） / A look at Utopai Studios, which raised $60M at a $1B valuation in October and combines its Utopai X AI video generation model with human creatives to make films (Variety)](https://www.techmeme.com/261208/p10) | Techmeme | AI |
+| 5 | [亚马逊确认正在测试来自 Rivr 的爬楼梯四轮送货机器人，Ri​​vr 是亚马逊 3 月份收购的一家总部位于苏黎世的自主机器人初创公司 (Todd Bishop/GeekWire) / Amazon confirms it is testing stair-climbing, four-wheeled delivery robots from Rivr, a Zurich-based autonomous robotics startup it acquired in March (Todd Bishop/GeekWire)](https://www.techmeme.com/261208/p7) | Techmeme | AI |
 
-> 共 38 条，以上为 TOP 5。
+> 共 43 条，以上为 TOP 5。
 
 ---
 
@@ -53,17 +53,15 @@
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
 | 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | 少数派 · 热门文章 | 认知/IP |
-| 2 | [沈海高速隧道火灾：没能抵达的返乡路](https://mp.weixin.qq.com/s/NdktY9a2ZaY0PRjqdLqKqQ) | 三联生活周刊 | 回乡/情感 |
-| 3 | [华裔移民在纽约遇害，其家乡村庄及中国各地深感悲痛 - NBC News](https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232) | www.nbcnews.com | 回乡/情感 |
-| 4 | [香港茶餐厅美食的多元魅力——在食谱《Cha Chaan Teng》中，厨师 Lucas Sin 赞颂家乡全天营业咖啡馆的巧妙技艺。](https://www.newyorker.com/magazine/2026/12/14/the-eclectic-pleasures-of-hong-kong-diner-food) | www.newyorker.com | 回乡/情感 |
+| 2 | [Show HN: Clipping AI——将长视频转成短视频，不在句子中间剪断](https://clipping-ai.com/) | clipping-ai.com | AI/IP |
+| 3 | [我们买不起圣迭戈的住房，所以转而在捷克乡村买了一套公寓](https://www.businessinsider.com/moved-to-czech-republic-from-california-affordable-housing-2026-12) | www.businessinsider.com | 回乡 |
+| 4 | [沈海高速隧道火灾：没能抵达的返乡路](https://mp.weixin.qq.com/s/NdktY9a2ZaY0PRjqdLqKqQ) | 三联生活周刊 | 回乡/情感 |
 
 ---
 
 ## 💰 变现雷达
 
-| # | 标题 | 来源 | 分类 |
-|---|------|------|------|
-| 1 | [低收入消费者引领今年假日消费增长](https://finance.yahoo.com/economy/article/lower-income-consumers-are-leading-this-years-holiday-spending-growth-182430921.html) | finance.yahoo.com | 变现 |
+> 今日无优质信息源，待补充。
 
 ---
 
@@ -75,8 +73,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-08T00:51:23.418Z
-- **总资讯数**：4162 条原始 → 658 条筛选后
+- **聚合时间**：2026-12-08T12:27:22.283Z
+- **总资讯数**：4154 条原始 → 628 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
