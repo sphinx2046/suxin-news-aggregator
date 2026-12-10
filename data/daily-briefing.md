@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [刚刚！Anthropic封杀Claude破解全网密码](https://aiera.com.cn/asi-post.html?id=127427) | 新智元 | AI |
-| 2 | [OpenAI重磅解密，内部模型开始盘算下一代模型！](https://aiera.com.cn/asi-post.html?id=127417) | 新智元 | AI |
-| 3 | [刚刚，小扎放出最小模型！只花1%，编程反超自家旗舰](https://aiera.com.cn/asi-post.html?id=127402) | 新智元 | AI |
-| 4 | [AI视频杀入1分钱时代！3毛钱让「女团出道」](https://aiera.com.cn/asi-post.html?id=127376) | 新智元 | AI |
-| 5 | [谷歌早摸到AI造AI门路，却在最后一步刹车！加速派哈萨比斯怕什么](https://aiera.com.cn/asi-post.html?id=127367) | 新智元 | AI |
+| 1 | [Bring Back Netbooks Please](https://jetgirl.art/bring-back-netbooks-please) | Hacker News | 人文 |
+| 2 | [GitLab 向每个实例推送提示注入 / GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance) | Hacker News | AI |
+| 3 | [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html) | Hacker News | 人文 |
+| 4 | [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) | Hacker News | AI |
+| 5 | [据报道，DeepSeek拟在上海IPO中寻求2500亿美元估值 / DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion) | Hacker News | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战](https://juejin.cn/post/7716512074034217014) | juejin | AI |
-| 2 | [让 AI 只听你说话：防旁人打断实战](https://juejin.cn/post/7716606322779586594) | juejin | AI |
-| 3 | [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669) | sspai | AI |
-| 4 | [Zerostack Client SDK – 用于构建代理的类 Unix 库 / Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk) | Hacker News | AI |
-| 5 | [我测试了 Gemini、ChatGPT 和 Claude 将照片转换为 PDF 的能力；只有一个人做对了 / I tested Gemini, ChatGPT, and Claude at turning photos into PDFs; only one got it right](https://www.androidpolice.com/i-tested-gemini-chatgpt-claude-at-turning-photos-into-pdf-one-got-it-right) | Android Police | AI |
+| 1 | [AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps](https://www.wired.com/story/flora-ai-ivy-agent) | Wired | AI |
+| 2 | [OpenAI and Anthropic put $200M into a fund to build San Francisco homes](https://thenextweb.com/news/openai-anthropic-san-francisco-housing-catalyst-fund) | The Next Web | AI |
+| 3 | [Google Adds Chat-Based Skill Building to Gemini in Chrome](https://www.macrumors.com/2026/12/10/chrome-gemini-improvements) | Mac Rumors | AI |
+| 4 | [I challenged Gemini to build a OneNote and Samsung Notes rival; it deserves a spot on the Play Store](https://www.androidpolice.com/challenged-gemini-to-build-onenote-samsung-notes-rival-the-result-deserves-spot-on-play-store) | Android Police | AI |
+| 5 | ['I’m trying to build technology that helps people matter more again': Colin Angle on why the humanoid robot makers have it all wrong](https://www.techradar.com/science/robotics/im-trying-to-build-technology-that-helps-people-matter-more-again-colin-angle-on-why-the-humanoid-robot-makers-have-it-all-wrong) | TechRadar | AI |
 
-> 共 14 条，以上为 TOP 5。
+> 共 17 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [谷歌Nano Banana 3来了！反杀GPT，全球免费用](https://aiera.com.cn/asi-post.html?id=127453) | 新智元 | AI |
-| 2 | [AI下，第一个消失的岗位或许来了！](https://juejin.cn/post/7717157260724813834) | juejin | AI |
-| 3 | [手把手上手 Orca：用一套开源工作台同时跑 Claude Code、Codex 与 Antigravity](https://juejin.cn/post/7716495265452965915) | juejin | AI |
-| 4 | [App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) | sspai | AI |
-| 5 | [App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你](https://sspai.com/post/119310) | sspai | AI |
+| 1 | [两项众议院法案拟通过 KYC 核查和禁止发布模型权重来监管开放权重 AI / Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910) | Hacker News | AI |
+| 2 | [Adobe announces integration with Meta's Muse AI agent](https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent) | Engadget | AI |
+| 3 | [ZaiNar raises $190M at $3.5B to build the infrastructure physical AI lacks](https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai) | The Next Web | AI |
+| 4 | [亚马逊将于2027年推出移动 AI 设备。Panay 表示，客户“想要它”。 / Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says) | Ars Technica | AI |
+| 5 | [AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)](https://www.techmeme.com/261210/p49) | Techmeme | AI |
 
-> 共 47 条，以上为 TOP 5。
+> 共 42 条，以上为 TOP 5。
 
 ---
 
@@ -52,8 +52,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | sspai | 认知/IP |
-| 2 | [OnlyFans创作者真正卖的是什么？](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling) | www.theguardian.com | IP |
+| 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | 少数派 · 热门文章 | 认知/IP |
+| 2 | [农村土地市场如何挑战酋长的权力](https://www.economist.com/middle-east-and-africa/2026/12/10/how-rural-land-markets-challenge-the-power-of-chiefs) | www.economist.com | 回乡 |
+| 3 | [Starlink在有竞争的地区降价。最需要它的美国农村居民却遭遇涨价。](https://www.businessinsider.com/starlink-dynamic-pricing-raise-costs-rural-americans-internet-elon-musk-2026-12) | www.businessinsider.com | 回乡 |
 
 ---
 
@@ -61,11 +62,10 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [受芯片需求强劲推动，Broadcom上调2027财年AI收入预期](https://reut.rs/3VjP9H5) | reut.rs | AI/变现 |
-| 2 | [Colette Kress担任Nvidia临时CEO的11天里，折合每小时收入7.7万美元](https://www.businessinsider.com/nvidia-colette-kress-interim-ceo-pay-package-jensen-huang-salary-2026-12) | www.businessinsider.com | 变现 |
-| 3 | [美国每天为国债支付35亿美元利息，而特朗普关于关税收入的宏大计划甚至连成本的20%都无法覆盖 - Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/america-spending-3-5-billion-115412366.html) | finance.yahoo.com | 变现 |
+| 1 | [“5-10年实现全民史诗级收入”，马斯克最新访谈聊未来预测：我可能会迟到，但从不爽约](https://www.36kr.com/p/4105740435736068) | 36氪 · 24小时热榜 | 变现 |
+| 2 | [Mike Rowe 遇到了 30 岁以下、年收入高达 29 万美元的数据中心电工。他给大学毕业生的建议是：“学焊接。” - Yahoo Finance](https://finance.yahoo.com/small-business/articles/mike-rowe-met-data-center-154911085.html) | finance.yahoo.com | 变现 |
+| 3 | [如何统一管理多个应用的收入和支出](https://news.ycombinator.com/item?id=50838027) | news.ycombinator.com | 变现 |
 | 4 | [马斯克：奇点已到，未来5到10年你我都有“超高收入”|【经纬低调分享】](https://mp.weixin.qq.com/s/ENyhO5bfsO-YTQIY_nilFg) | 经纬创投 | 变现 |
-| 5 | [我已经被裁员过3次。我明白了，不应该只依赖一种收入来源。](https://www.businessinsider.com/after-multiple-layoffs-found-new-way-to-create-career-stability-2026-12) | www.businessinsider.com | 变现 |
 
 ---
 
@@ -77,8 +77,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-10T04:43:41.439Z
-- **总资讯数**：4177 条原始 → 686 条筛选后
+- **聚合时间**：2026-12-10T21:28:06.795Z
+- **总资讯数**：4180 条原始 → 718 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
