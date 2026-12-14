@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活](https://aiera.com.cn/asi-post.html?id=127817) | 新智元 | AI |
-| 2 | [硅谷新贵备战AI末日！A/幕僚长靶场练枪，避难庄园预算高达1.4亿](https://aiera.com.cn/asi-post.html?id=127797) | 新智元 | AI |
-| 3 | [哈佛权威认证！Claude审稿完胜人类，高薪专家被虐惨了](https://aiera.com.cn/asi-post.html?id=127778) | 新智元 | AI |
-| 4 | [精英与 slop 的合流](https://mp.weixin.qq.com/s/AfXO2wLn9KtANmLUgaEJAw) | 产品犬舍 | 其他 |
-| 5 | [不是人类在AI面前一败涂地，而是你在AI面前一败涂地](https://mp.weixin.qq.com/s/XbtLiFhitBbvhKfpEhgs-g) | 产品犬舍 | AI |
+| 1 | [Jason AI GTM 安全带 / Jason AI GTM Harness](https://www.producthunt.com/products/reply-io) | producthunt | AI |
+| 2 | [论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图](https://sspai.com/post/119563) | sspai | AI |
+| 3 | [Microsoft 365 上的服务降级 / Service Degradation on Microsoft 365](https://status.cloud.microsoft/) | Hacker News | 其他 |
+| 4 | [Show HN: DevBeacon – 在 Mac 刘海处查看哪些 AI 编码代理需要你 / Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon) | Hacker News | AI |
+| 5 | [退位 / The Abdication](https://svgraves.com/essays/the-abdication) | Hacker News | 其他 |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [长会话防降智实战：Claude Code、Codex 与 Antigravity 的纠偏、回退、压缩与分叉](https://juejin.cn/post/7718018167830429730) | juejin | AI |
-| 2 | [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669) | sspai | AI |
-| 3 | [How to get better results from Claude](https://www.engadget.com/2338825/how-get-better-results-claude) | Engadget | AI |
-| 4 | [用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册](https://juejin.cn/post/7717202523476606976) | 掘金 · 人工智能本周最热 | AI |
-| 5 | [让 AI 只听你说话：防旁人打断实战](https://juejin.cn/post/7716606322779586594) | 掘金 · 人工智能本周最热 | AI |
+| 1 | [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669) | sspai | AI |
+| 2 | [我找不到 Android 应用程序来管理我的汽车，所以我请 Gemini 制作一个；这让我大吃一惊 / I couldn't find an Android app to manage my car, so I asked Gemini to build one; it blew my mind](https://www.androidpolice.com/could-not-find-an-android-app-to-manage-my-car-so-asked-gemini-to-build-one-it-blew-my-mind) | Android Police | AI |
+| 3 | [资料来源：Nscale 一直在与 Nvidia 就一项财务担保进行讨论，以帮助其获得贷款，以继续建设数据中心来为 Anthropic 提供服务（Cory Weinberg/纽约时报） / Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)](https://www.techmeme.com/261214/p27) | Techmeme | AI |
+| 4 | [A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (Cecilia Kang/New York Times)](https://www.techmeme.com/261214/p16) | Techmeme | AI |
+| 5 | [UK must build more data centres to support AI, says ex-PM Blair](https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss) | BBC News | AI |
 
-> 共 7 条，以上为 TOP 5。
+> 共 11 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南](https://juejin.cn/post/7717714933547712546) | juejin | AI |
-| 2 | [OpenAI 发布 GPT-6.3 As](https://juejin.cn/post/7717880494365818943) | juejin | AI |
-| 3 | [App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) | sspai | AI |
-| 4 | [Huawei says it shipped more than 1 million Ascend AI products in 2026](https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026) | The Next Web | AI |
-| 5 | [OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship](https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra) | Mac Rumors | AI |
+| 1 | [App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) | sspai | AI |
+| 2 | [启动 HN：AgentJam (YC W25) – 允许您的客服人员与网络上的任何客服人员通话 / Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com/) | Hacker News | AI |
+| 3 | [我尝试了 Google 的 Nano Banana 3——人工智能的编辑时代正式到来 / I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here) | Wired | AI |
+| 4 | [据报道，苹果计划在短短几个月内推出四款人工智能产品 / Apple Reportedly Plans Four AI Product Launches in Just a Few Months](https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches) | Mac Rumors | AI |
+| 5 | [据报道，苹果计划在 2027 年对 AI 服务器进行重大升级 / Apple Reportedly Planning Major AI Server Upgrade in 2027](https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade) | Mac Rumors | AI |
 
-> 共 36 条，以上为 TOP 5。
+> 共 28 条，以上为 TOP 5。
 
 ---
 
@@ -52,13 +52,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [GPT-6.3 Astra流量爆表！OpenAI紧急调算力](https://aiera.com.cn/asi-post.html?id=127810) | 新智元 | AI/IP |
-| 2 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | sspai | 认知/IP |
-| 3 | [GPT-6.3 Astra流量爆表！OpenAl紧急调算力](https://mp.weixin.qq.com/s/HuYCM4RD7_Y_CdVniKyTQg) | 新智元 | AI/IP |
-| 4 | [一个“屡战屡败”的减肥博主，何以让无数人追更?](https://mp.weixin.qq.com/s/4OsqfygD6_1wT2u_o96k6w) | 三联生活周刊 | IP/情感 |
-| 5 | [我通过和一台旧 Echo Dot 对话，把家乡变成了一个面积达 144 平方公里的开放世界](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot) | quesma.com | 回乡/情感 |
+| 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | sspai | 认知/IP |
+| 2 | [耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园](https://www.aibase.com/news/32877) | AIbase | AI/IP |
+| 3 | [特朗普在G20峰会上呼吁尊重普京；中国农村发生强震，造成60多人死亡：晨间综述 - NBC News](https://www.nbcnews.com/news/us-news/trump-urges-respect-putin-g20-powerful-earthquake-kills-60-rural-china-rcna614290) | www.nbcnews.com | 回乡 |
+| 4 | [2026 年最佳播客——在行业裁员和文化转向视频的背景下，才华横溢的创作者证明了制作精良的纪实音频经久不衰的力量，以及其核心深刻动人的人性故事。](https://www.newyorker.com/culture/2026-in-review/the-best-podcasts-of-2026) | www.newyorker.com | IP |
+| 5 | [GPT-6.3 Astra流量爆表！OpenAI紧急调算力](https://aiera.com.cn/asi-post.html?id=127810) | 新智元 | AI/IP |
 
-> 共 6 条，以上为 TOP 5。
+> 共 8 条，以上为 TOP 5。
 
 ---
 
@@ -66,9 +66,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [十年间，纳什维尔的百万富翁人数增至三倍；如今当地居民年收入需达13.8万美元才能买得起中位价位的住房 - Yahoo Finance](https://finance.yahoo.com/real-estate/articles/nashvilles-multimillionaire-population-triples-decade-171500272.html) | finance.yahoo.com | 变现 |
-| 2 | [我开发了一个能读懂阿拉伯语自由职业合同的工具，而难点并不在模型](https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of) | dev.to | AI/变现 |
-| 3 | [医疗账单压垮美国民众之际，医疗保健行业CEO收入达43亿美元](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase) | arstechnica.com | 变现 |
+| 1 | [特朗普税法提高SALT扣除上限，最大受益者年收入为25万至50万美元](https://www.bloomberg.com/news/articles/2026-12-14/trump-tax-law-salt-cap-boost-s-biggest-winners-made-250-000-to-500-000) | www.bloomberg.com | 变现 |
+| 2 | [今年，我转售运动鞋的收入超过70万美元。起初这只是我的副业，但后来我辞掉工作，全职做这件事。](https://www.businessinsider.com/how-turned-sneaker-reselling-hobby-into-6-figure-business-2026-12) | www.businessinsider.com | 变现 |
+| 3 | [我开发了一个能读懂阿拉伯语自由职业合同的工具，而难点并不在模型](https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of) | dev.to | AI/变现 |
 
 ---
 
@@ -80,8 +80,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-14T01:25:07.714Z
-- **总资讯数**：3916 条原始 → 555 条筛选后
+- **聚合时间**：2026-12-14T16:26:20.966Z
+- **总资讯数**：4091 条原始 → 633 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
