@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [OpenAI出大事了！金主都在集体跑路，奥特曼派出GPT-6.3救火](https://aiera.com.cn/asi-post.html?id=128041) | 新智元 | AI |
-| 2 | [刚刚，GPT用26倍手速闪电操控电脑！人类已经插不上手了](https://aiera.com.cn/asi-post.html?id=128026) | 新智元 | AI |
-| 3 | [国产算力双旗舰登场！直指十万亿参数大模型](https://aiera.com.cn/asi-post.html?id=127992) | 新智元 | AI |
-| 4 | [Show HN: Undertone——使用近超声波进行离线加密消息传递 / Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone) | Hacker News | 人文 |
-| 5 | [AI攻击工具正在对技术债务发出追加保证金通知 - Krebs on Security / AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt) | Hacker News | AI |
+| 1 | [新的 DeepSeek Flash 在我们的编码基准测试中击败了 Sonnet 5.5 和 GPT-6 Astra / New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) | Hacker News | AI |
+| 2 | [每月 799 美元的热水器使用两个 RTX 4090 来加热淋浴并运行 AI / $799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html) | Hacker News | AI |
+| 3 | [人工智能破坏了数十年有效解决问题的研究 / AI Undermines Decades of Research on Effective Problem Solving](https://www.fast.ai/posts/2026-12-09-problem-finding) | Hacker News | AI |
+| 4 | [Allstate 几乎一直在遭受 AI 工具的攻击 / Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) | Hacker News | AI |
+| 5 | [双子座钛金 / Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) | Hacker News | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [I let Claude and Gemini build my Spotify playlist; only one got it right](https://www.androidpolice.com/i-let-claude-gemini-build-my-spotify-playlist-only-one-got-it-right) | Android Police | AI |
-| 2 | [普京提议在废弃的北极煤矿中建立俄罗斯人工智能数据中心——他希望美国提供帮助 / Putin proposes building Russian AI data centers in abandoned Arctic coal mines — and he wants the US to help](https://www.techradar.com/pro/putin-proposes-building-russian-ai-data-centers-in-abandoned-arctic-coal-mines-and-he-wants-the-us-to-help) | TechRadar | AI |
-| 3 | [前首相布莱尔表示，英国必须建设更多数据中心来支持人工智能 / UK must build more data centres to support AI, says ex-PM Blair](https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss) | BBC News | AI |
-| 4 | [用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册](https://juejin.cn/post/7717202523476606976) | 掘金 · 人工智能本周最热 | AI |
-| 5 | [Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH）](https://juejin.cn/post/7718256356805279784) | 掘金 · 人工智能本周最热 | AI |
+| 1 | [“我没有背叛任何人”：Mira Murati 谈如何打造 OpenAI 竞争对手以及她的好莱坞形象 / ‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie) | Wired | AI |
+| 2 | [自学成才的工程师 Oat Wongsajjat​​hiti 构建了企业信任的人工智能 / Self-taught engineer Oat Wongsajjathiti builds AI that businesses trust](https://thenextweb.com/news/oat-wongsajjathiti-monk-ai-engineer) | The Next Web | AI |
+| 3 | [我用 Claude 为我编写的应用程序将一台廉价的 Temu 投影仪变成了墙壁装饰 / I turned a cheap Temu projector into wall decor with an app Claude wrote for me](https://www.androidpolice.com/temu-projector-betta-fish-wall-claude) | Android Police | AI |
+| 4 | [我让 Claude 和 Gemini 建立我的 Spotify 播放列表；只有一个人做对了 / I let Claude and Gemini build my Spotify playlist; only one got it right](https://www.androidpolice.com/i-let-claude-gemini-build-my-spotify-playlist-only-one-got-it-right) | Android Police | AI |
+| 5 | [OpenAI says it cut bot-blocking rates "more than in half" across the top 1,000 websites over a two-week span in November and is building verification solutions (Natalie Lung/Bloomberg)](https://www.techmeme.com/261216/p43) | Techmeme | AI |
 
-> 共 11 条，以上为 TOP 5。
+> 共 14 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [ChatGPT正式上线重大改版，Chat与Work合二为一！](https://aiera.com.cn/asi-post.html?id=128005) | 新智元 | AI |
-| 2 | [Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation) | TechCrunch | AI |
-| 3 | [Goodfire raises $200M at $2.1B to work out how AI models think](https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability) | The Next Web | AI |
-| 4 | [All Purpose raises $180M for AI agent teams at $1bn valuation, WSJ reports](https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea) | The Next Web | AI |
+| 1 | [火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新体验](https://aiera.com.cn/asi-post.html?id=128054) | 新智元 | AI |
+| 2 | [Opensky——OpenAI Skydive 的最佳开源替代方案 / Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) | Hacker News | AI |
+| 3 | [谷歌推出 Gemini Titanium，一种网络安全人工智能模型，在 48 小时内发现了 100 多个严重漏洞 / Google Unveils Gemini Titanium, a Cybersecurity AI Model That Found More Than 100 Critical Vulnerabilities In 48 Hours](https://tech.slashdot.org/story/26/12/16/1656251/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours) | Slashdot | AI |
+| 4 | [OpenAI 的安全审计师之一 Goodfire 以 2.1B 美元的估值筹集了 2 亿美元 / Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation) | TechCrunch | AI |
 | 5 | [Apple 新闻编辑室：“Apple 通过 27.3 软件更新扩展了 Siri AI，使其更加有用” / Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates) | Daring Fireball | AI |
 
-> 共 70 条，以上为 TOP 5。
+> 共 61 条，以上为 TOP 5。
 
 ---
 
@@ -53,15 +53,13 @@
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
 | 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | 少数派 · 热门文章 | 认知/IP |
-| 2 | [Vibe 编程限制了创作者的潜力（2025）](https://www.connieliu.work/vibe-coding) | www.connieliu.work | IP |
+| 2 | [我达到 10,000 名粉丝和 50,000 次阅读啦！](https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0) | dev.to | 认知/IP |
 
 ---
 
 ## 💰 变现雷达
 
-| # | 标题 | 来源 | 分类 |
-|---|------|------|------|
-| 1 | [甲骨文公司 (ORCL)（2027财年第二季度）财报电话会议要点：云基础设施收入飙升146%…… - Yahoo Finance](https://finance.yahoo.com/technology/articles/oracle-corp-orcl-q2-2027-232014996.html) | finance.yahoo.com | 变现 |
+> 今日无优质信息源，待补充。
 
 ---
 
@@ -73,8 +71,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-16T06:49:07.294Z
-- **总资讯数**：4138 条原始 → 706 条筛选后
+- **聚合时间**：2026-12-16T18:28:22.900Z
+- **总资讯数**：4149 条原始 → 713 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
