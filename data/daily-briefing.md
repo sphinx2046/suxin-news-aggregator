@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [清华博士后联手GPT-6.3，挑战41年椭圆曲线难题！10小时找出新解](https://aiera.com.cn/asi-post.html?id=128312) | 新智元 | AI |
-| 2 | [刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想](https://aiera.com.cn/asi-post.html?id=128299) | 新智元 | AI |
-| 3 | [准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型](https://aiera.com.cn/asi-post.html?id=128245) | 新智元 | AI |
-| 4 | [同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕](https://juejin.cn/post/7720206215184007206) | juejin | AI |
-| 5 | [48GB 的 Mac 能跑多大的模型？我实测了 5 种 Qwen4 本地部署方案](https://juejin.cn/post/7719373532501753896) | juejin | AI |
+| 1 | [谎言、该死的谎言和 AI 基准测试 / Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks) | Hacker News | AI |
+| 2 | [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) | Hacker News | AI |
+| 3 | [NoModem——在一块 5 美元的 ESP32-S3 上实现 LTE：无需调制解调器芯片，也无需 SIM 卡 / NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) | Hacker News | 其他 |
+| 4 | [你所在城市的 The Hacker News 社区 / The Hacker News community in your city](https://meet.hn/) | Hacker News | 人文 |
+| 5 | [Sergey Brin says management is the 'easiest thing to do with AI'](https://www.businessinsider.com/sergey-brin-uses-ai-management-leadership-summaries-google-gemini-2025-5) | Reddit | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）](https://juejin.cn/post/7719467001668091939) | juejin | AI |
-| 2 | [Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化](https://juejin.cn/post/7719401527127916598) | juejin | AI |
-| 3 | [如何为 Agent 编写好用的工具：核心原理与实战拆解](https://juejin.cn/post/7719391659331584000) | juejin | AI |
-| 4 | [显示 HN：我的 DeepSeek Harness 插件：看板、Handoff、Sidecar、YAML 工作流程 / Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) | Hacker News | AI |
-| 5 | [我用自定义 Gemini 技能替换了重复的聊天机器人提示，以消除重复的提示 / I replaced repetitive chatbot prompts with custom Gemini skills to eliminate repetitive prompting](https://www.androidpolice.com/replace-repetitive-ai-prompts-with-custom-gemini-skills) | Android Police | AI |
+| 1 | [【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）](https://juejin.cn/post/7719467001668091939) | 掘金 · 人工智能本周最热 | AI |
+| 2 | [Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH）](https://juejin.cn/post/7718256356805279784) | 掘金 · 人工智能本周最热 | AI |
+| 3 | [长会话防降智实战：Claude Code、Codex 与 Antigravity 的纠偏、回退、压缩与分叉](https://juejin.cn/post/7718018167830429730) | 掘金 · 人工智能本周最热 | AI |
+| 4 | [Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化](https://juejin.cn/post/7719401527127916598) | 掘金 · 人工智能本周最热 | AI |
+| 5 | [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669) | sspai | AI |
 
-> 共 12 条，以上为 TOP 5。
+> 共 11 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [刚刚，谷歌全新模型Gemini Titanium上线！](https://aiera.com.cn/asi-post.html?id=128285) | 新智元 | AI |
-| 2 | [OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清](https://juejin.cn/post/7719435503519891471) | juejin | AI |
-| 3 | [OpenAI Skydive 的开源约 30 MB Go 替代品 / Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) | Hacker News | AI |
-| 4 | [AI 公司把心里话说出来了 / AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud) | Hacker News | AI |
-| 5 | [来认识一下尼日利亚的创作者，他们发布假名人人工智能八卦以获得愤怒的点击 / Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks](https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks) | Wired | AI |
+| 1 | [开源的约 30 MB Go 版 OpenAI Skydive 替代方案 / Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) | Hacker News | AI |
+| 2 | [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it) | TechCrunch | AI |
+| 3 | [Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models) | TechCrunch | AI |
+| 4 | [Perplexity launches a coding agent that swaps AI models mid-task](https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex) | The Next Web | AI |
+| 5 | [Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates) | Daring Fireball | AI |
 
-> 共 61 条，以上为 TOP 5。
+> 共 59 条，以上为 TOP 5。
 
 ---
 
@@ -52,10 +52,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万](https://juejin.cn/post/7719329293152026660) | juejin | AI/IP |
-| 2 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | 少数派 · 热门文章 | 认知/IP |
-| 3 | [Nespresso粉丝称，缩水式通胀也波及了他们的晨间咖啡：“这到底是什么鬼？”](https://www.businessinsider.com/nespresso-fans-complain-shrinkflation-coffee-pods-weaker-taste-company-response-2026-12) | www.businessinsider.com | IP |
-| 4 | [我40多岁时搬到了法国乡村。在这里生活梦想成真，但也经历了很大的适应过程。](https://www.businessinsider.com/moving-to-french-countryside-adjustment-challenges-lifestyle-changes-2026-12) | www.businessinsider.com | 回乡/情感 |
+| 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | 少数派 · 热门文章 | 认知/IP |
+| 2 | [减轻负载：Discord 如何在出现故障时疏导恰当的流量](https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong) | discord.com | IP |
+| 3 | [Show HN: Vlog 创作者提词器，一款免费的语音跟随提词器](https://teleprompter.saturncube.com/) | teleprompter.saturncube.com | AI/IP |
+| 4 | [随着争夺眼球的竞争升温，各品牌携手开展创作者营销活动](https://www.businessinsider.com/creator-marketing-matures-influencers-bundle-brand-deals-2026-12) | www.businessinsider.com | IP |
+| 5 | [Nespresso粉丝称，缩水式通胀也波及了他们的晨间咖啡：“这到底是什么鬼？”](https://www.businessinsider.com/nespresso-fans-complain-shrinkflation-coffee-pods-weaker-taste-company-response-2026-12) | www.businessinsider.com | IP |
 
 ---
 
@@ -63,9 +64,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [150亿美元估值、把「套壳」做成视频赛道最赚钱的生意，Higgsfield...](https://mp.weixin.qq.com/s/0bY8-tFT84L8fAYNqvLImg) | FounderPark | 变现 |
-| 2 | [12月17日(勤商日历卡片)：赚钱的方法，每天都在变；赚钱的公理...](https://mp.weixin.qq.com/s/6QL0_r0g0i_TpdDeBn6C6A) | 刘润 | 变现 |
-| 3 | [特朗普白宫失去了许多薪酬最高的工作人员。查看完整名单及他们的收入。](https://www.businessinsider.com/trump-white-house-highest-paid-staffers-who-left) | www.businessinsider.com | 变现 |
+| 1 | [Nvidia考虑与美国以外的数据中心分成收入，以避免芯片转运 - Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/nvidia-mulls-rev-sharing-non-192112006.html) | finance.yahoo.com | 变现 |
+| 2 | [150亿美元估值、把「套壳」做成视频赛道最赚钱的生意，Higgsfield...](https://mp.weixin.qq.com/s/0bY8-tFT84L8fAYNqvLImg) | FounderPark | 变现 |
+| 3 | [12月17日(勤商日历卡片)：赚钱的方法，每天都在变；赚钱的公理...](https://mp.weixin.qq.com/s/6QL0_r0g0i_TpdDeBn6C6A) | 刘润 | 变现 |
 
 ---
 
@@ -77,8 +78,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-18T07:24:45.214Z
-- **总资讯数**：4193 条原始 → 684 条筛选后
+- **聚合时间**：2026-12-18T14:28:24.636Z
+- **总资讯数**：4175 条原始 → 683 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
