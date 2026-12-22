@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [马斯克600亿美元买下Cursor，程序员却转身投奔Claude](https://aiera.com.cn/asi-post.html?id=128829) | 新智元 | AI |
-| 2 | [Anthropic遭连夜拉黑！英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub](https://aiera.com.cn/asi-post.html?id=128815) | 新智元 | AI |
-| 3 | [造Claude的公司：99%消息有AI参与，最忙的人只剩个“批”](https://aiera.com.cn/asi-post.html?id=128792) | 新智元 | AI |
-| 4 | [奥特曼送圣诞大礼！ChatGPT接管Windows电脑，Codex额度回满](https://aiera.com.cn/asi-post.html?id=128782) | 新智元 | AI |
-| 5 | [康奈尔博士亲测Claude「拖后腿」：代码比原版快几倍，改到超时还没交](https://aiera.com.cn/asi-post.html?id=128769) | 新智元 | AI |
+| 1 | [2027 年，AI 将加速十倍](https://juejin.cn/post/7721267154368282664) | juejin | AI |
+| 2 | [浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？](https://juejin.cn/post/7721301601008992266) | juejin | AI |
+| 3 | [AI 工程师面试的 30 个核心概念：一条从 token 到生产的链路](https://juejin.cn/post/7720858163885424703) | juejin | AI |
+| 4 | [AI 时代，前端怎么转型大前端？聊聊我上手 iOS 和 Android 的经历](https://juejin.cn/post/7720699515729133602) | juejin | AI |
+| 5 | [从零设计一个AI漫剧生产平台：96个页面背后的技术思考](https://juejin.cn/post/7720834968252284928) | juejin | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -26,11 +26,11 @@
 |---|------|------|------|
 | 1 | [Google AI Plus 与 AI Pro：我尝试了一周 5 美元的 Gemini 计划 / Google AI Plus vs. AI Pro: I tried the $5 Gemini plan for a week](https://www.androidpolice.com/switched-google-ai-pro-to-ai-plus-for-a-week) | Android Police | AI |
 | 2 | [阻止人工智能竞赛的极其简单的方法 / A surprisingly simple way to stop the AI race](https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia) | Recode | AI |
-| 3 | [Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)](https://www.techmeme.com/261221/p38) | Techmeme | AI |
-| 4 | [【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）](https://juejin.cn/post/7719467001668091939) | 掘金 · 人工智能本周最热 | AI |
-| 5 | [Claude Code + GPT-6.3 Astra 提速实战：减少重复搜索、测试和会话压缩耗时](https://www.oschina.net/news/504425) | 开源中国 · 热门资讯 | AI |
+| 3 | [AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)](https://www.techmeme.com/261222/p24) | Techmeme | AI |
+| 4 | [Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)](https://www.techmeme.com/261222/p18) | Techmeme | AI |
+| 5 | [Claude Code's creator says "we are entering the software singularity" where "software becomes faster to build than to plan", signaling "a general singularity" (Boris Cherny/Boris Cherny's Blog)](https://www.techmeme.com/261222/p15) | Techmeme | AI |
 
-> 共 6 条，以上为 TOP 5。
+> 共 12 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Meta 推出 Muse 网络让 AI 代理相互对话 / Meta Launches Muse Network To Let AI Agents Talk to Each Other](https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other) | Slashdot | AI |
-| 2 | [Anthropic 首次推出 Opus 5.6 和 Sonnet 5.6，对人工智能研究的限制存在争议 / Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research](https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research) | Slashdot | AI |
-| 3 | [Anthropic 发布具有增强 3D 技能的新 Sonnet 和 Opus 模型 / Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills) | TechCrunch | AI |
-| 4 | [OpenAI 寻求 GPT-Ada 的合作伙伴，这是一个强大的未发布的人工智能模型 / OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model) | TechCrunch | AI |
-| 5 | [Earendil 发布开源代理操作系统 Pi Roam / Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system) | TechCrunch | AI |
+| 1 | [AIVA品牌发布MEEVO AI原生架构，AIVA ME7开启预订](https://aiera.com.cn/asi-post.html?id=128842) | 新智元 | AI |
+| 2 | [Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解](https://juejin.cn/post/7720948298132504614) | juejin | AI |
+| 3 | [Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token](https://juejin.cn/post/7721649901454000164) | juejin | AI |
+| 4 | [🔥🔥Orca 已经把“AI 代理”做成了开源控制台](https://juejin.cn/post/7721562177899954185) | juejin | AI |
+| 5 | [做开源的建议收藏！我给 GitHub 装了个 AI 客服，自己翻仓库、自动回复 Issue](https://juejin.cn/post/7721301601009582090) | juejin | AI |
 
-> 共 69 条，以上为 TOP 5。
+> 共 73 条，以上为 TOP 5。
 
 ---
 
@@ -52,11 +52,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万](https://juejin.cn/post/7719329293152026660) | 掘金 · 人工智能本周最热 | AI/IP |
-| 2 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | sspai | 认知/IP |
-| 3 | [Show HN: 免费浏览器端 9:16 创作者工具（无需上传，无需登录）](https://reelmemes.app/tools) | reelmemes.app | IP |
-| 4 | [在中国农村，年轻干部创新思路，重振空心村 - South China Morning Post](https://www.scmp.com/news/china/politics/article/3378922/rural-china-young-officials-get-creative-revive-hollowed-out-villages) | www.scmp.com | 回乡 |
-| 5 | [《海贼王》《火影忍者》和《死神》的创作者在 Jump Festa 2027 上公布最新消息](https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss) | www.bbc.co.uk | IP |
+| 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | sspai | 认知/IP |
+| 2 | [粉丝将新版《哈利·波特》系列与J.K.罗琳的政治立场相权衡：“我不觉得内疚”](https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans) | www.theguardian.com | IP |
+| 3 | [Show HN: 几秒钟内修复和还原你的老家庭照片](https://pinin.ai/) | pinin.ai | AI/回乡/情感 |
+| 4 | [“我已经不再适合加拿大”：一些非洲人正在回乡，但回去并不总是容易](https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss) | www.bbc.co.uk | 回乡 |
+| 5 | [我拥有超过 6 万粉丝的 Instagram 科技博客被 Meta 下架了](https://news.ycombinator.com/item?id=51002839) | news.ycombinator.com | IP |
+
+> 共 6 条，以上为 TOP 5。
 
 ---
 
@@ -64,9 +66,10 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [遭黑客攻击后，Woolworths预计损失收入将超过10亿澳元](https://www.bloomberg.com/news/articles/2026-12-22/woolworths-lost-revenue-seen-soaring-past-a-1-billion-after-hack) | www.bloomberg.com | 变现 |
-| 2 | [观点这就是美国的收入不平等。你怎么看？](https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html?smid=bsky-nytimes) | www.nytimes.com | 变现 |
-| 3 | [NFL最炙手可热的四分卫正为2.5亿美元的巨额收入而战](https://on.wsj.com/4Azkjsg) | on.wsj.com | 变现 |
+| 1 | [政府借贷成本飙升161%，家庭收入停滞不前](https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687) | news.sky.com | 变现/情感 |
+| 2 | [Recupra - 挽回诊所因空置时段而损失的收入](https://www.producthunt.com/r/MRQQHJ7IXDMF2S) | www.producthunt.com | 变现 |
+| 3 | [观点这就是美国的收入不平等。你怎么看？](https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html?smid=bsky-nytimes) | www.nytimes.com | 变现 |
+| 4 | [NFL最炙手可热的四分卫正为2.5亿美元的巨额收入而战](https://on.wsj.com/4Azkjsg) | on.wsj.com | 变现 |
 
 ---
 
@@ -78,8 +81,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-22T04:29:40.537Z
-- **总资讯数**：4168 条原始 → 753 条筛选后
+- **聚合时间**：2026-12-22T13:01:18.258Z
+- **总资讯数**：4096 条原始 → 740 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
