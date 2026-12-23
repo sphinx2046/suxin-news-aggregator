@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Beklemek](https://medium.com/@zumramm0/beklemek-3d962c4714c6?source=rss------thinking-5) | Medium · Thinking | 其他 |
-| 2 | [2027 年，AI 将加速十倍](https://juejin.cn/post/7721267154368282664) | juejin | AI |
-| 3 | [2026年 AI Coding最佳实践](https://juejin.cn/post/7721908500590739510) | juejin | AI |
-| 4 | [浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？](https://juejin.cn/post/7721301601008992266) | juejin | AI |
-| 5 | [我把项目里的 `v-if="role === 'admin'"` 全删了：中后台权限系统，别让 AI 给你写成一锅粥](https://juejin.cn/post/7721330782039752746) | juejin | AI |
+| 1 | [2027 年，AI 将加速十倍](https://juejin.cn/post/7721267154368282664) | juejin | AI |
+| 2 | [2026年 AI Coding最佳实践](https://juejin.cn/post/7721908500590739510) | juejin | AI |
+| 3 | [浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？](https://juejin.cn/post/7721301601008992266) | juejin | AI |
+| 4 | [我把项目里的 `v-if="role === 'admin'"` 全删了：中后台权限系统，别让 AI 给你写成一锅粥](https://juejin.cn/post/7721330782039752746) | juejin | AI |
+| 5 | [GPT-Ada 再次论证了大睡理论的合理性](https://juejin.cn/post/7722023331121135656) | juejin | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -25,12 +25,12 @@
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
 | 1 | [Claude 3D Builds](https://www.producthunt.com/products/claude) | producthunt | AI |
-| 2 | [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds) | Hacker News | AI |
-| 3 | [I had Claude build custom Quick Settings tiles for my Android phone](https://www.androidpolice.com/claude-built-6-quick-settings-tiles-android-should-have-shipped) | Android Police | AI |
+| 2 | [I had Claude build custom Quick Settings tiles for my Android phone](https://www.androidpolice.com/claude-built-6-quick-settings-tiles-android-should-have-shipped) | Android Police | AI |
+| 3 | [Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)](https://www.techmeme.com/261223/p22) | Techmeme | AI |
 | 4 | [我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生](https://www.36kr.com/p/4124172799037700) | 36氪 · 24小时热榜 | AI |
-| 5 | [如何利用免费人工智能将分散的笔记和保存的想法变成可搜索的第二大脑 / How to Turn Scattered Notes and Saved Ideas Into a Searchable Second Brain With Free AI](https://medium.com/@grozdanand1/how-to-turn-scattered-notes-and-saved-ideas-into-a-searchable-second-brain-with-free-ai-2907e5c25d2d?source=rss------note_taking-5) | Medium · Note Taking | AI |
+| 5 | [Claude 3D Builds 生产什么 / What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds) | Hacker News · 24h最热 | AI |
 
-> 共 6 条，以上为 TOP 5。
+> 共 7 条，以上为 TOP 5。
 
 ---
 
@@ -41,10 +41,10 @@
 | 1 | [Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token](https://juejin.cn/post/7721649901454000164) | juejin | AI |
 | 2 | [🔥🔥Orca 已经把“AI 代理”做成了开源控制台](https://juejin.cn/post/7721562177899954185) | juejin | AI |
 | 3 | [DocCRM, 一款开源的AI CRM系统](https://juejin.cn/post/7721200334945517587) | juejin | AI |
-| 4 | [Meta Launches Muse Network To Let AI Agents Talk to Each Other](https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other) | Slashdot | AI |
+| 4 | [Friend's Updated AI Necklace Will Cost You $12,000 a Year](https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase) | Mac Rumors | AI |
 | 5 | [OpenAI's new model designed a CPU core that's 5x faster than the reference](https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster) | MakeUseOf | AI |
 
-> 共 58 条，以上为 TOP 5。
+> 共 53 条，以上为 TOP 5。
 
 ---
 
@@ -53,12 +53,9 @@
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
 | 1 | [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956) | sspai | 认知/IP |
-| 2 | [在菲律宾农村，即使上大学是普遍理想，父母对儿子的期望也会因出生顺序而异](https://phys.org/news/2026-12-parents-aspirations-sons-vary-birth.html) | phys.org | 回乡 |
-| 3 | [“我们被卷入了这个故事”：直面殖民遗产的苏塞克斯乡村教堂](https://www.theguardian.com/news/2026/dec/23/newtimber-sussex-church-confronting-colonial-legacy-enslaved-people-jamaica) | www.theguardian.com | 回乡 |
-| 4 | [当风味不再是单选题，酒类品牌如何靠近不同人群？|未来预想图](https://mp.weixin.qq.com/s/cRZYsYKsr7HFKEp_mNAHmg) | 第一财经YiMagazine | IP |
-| 5 | [内容即流量的今天，如何写出好文章？](https://mp.weixin.qq.com/s/wKm_PKvfAiE-jDDB9F9mCg) | 刘润 | IP |
-
-> 共 7 条，以上为 TOP 5。
+| 2 | [当风味不再是单选题，酒类品牌如何靠近不同人群？|未来预想图](https://mp.weixin.qq.com/s/cRZYsYKsr7HFKEp_mNAHmg) | 第一财经YiMagazine | IP |
+| 3 | [内容即流量的今天，如何写出好文章？](https://mp.weixin.qq.com/s/wKm_PKvfAiE-jDDB9F9mCg) | 刘润 | IP |
+| 4 | [可乐大战正将一款小众汽水逼入绝境。它的粉丝不会不战而退。](https://on.wsj.com/4DfDKsO) | on.wsj.com | IP |
 
 ---
 
@@ -66,7 +63,8 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [针对低收入劳动者的税收抵免与饮酒量增加无关](https://phys.org/news/2026-12-tax-credits-income-workers-link.html) | phys.org | 变现 |
+| 1 | [对于尚未产生收入的初创公司，哪种企业估值方法最合适？](https://news.ycombinator.com/item?id=51026369) | news.ycombinator.com | 变现 |
+| 2 | [为什么 AI 让独立开发者更快，却让团队更慢](https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7) | dev.to | AI/变现 |
 
 ---
 
@@ -78,8 +76,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-23T15:23:24.014Z
-- **总资讯数**：4122 条原始 → 693 条筛选后
+- **聚合时间**：2026-12-23T20:57:04.638Z
+- **总资讯数**：4130 条原始 → 710 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
