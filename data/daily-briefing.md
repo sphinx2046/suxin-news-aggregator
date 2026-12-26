@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Karpathy入职当天被「闭麦」！Anthropic被曝禁碰开放研究](https://aiera.com.cn/asi-post.html?id=129573) | 新智元 | AI |
-| 2 | [当AI接入物理世界，人类还有机会「拔网线」吗？](https://aiera.com.cn/asi-post.html?id=129525) | 新智元 | AI |
-| 3 | [GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？](https://aiera.com.cn/asi-post.html?id=129495) | 新智元 | AI |
-| 4 | [以色列科学家《Science》发文：有了AI，我大概不会招当年的自己](https://aiera.com.cn/asi-post.html?id=129460) | 新智元 | AI |
-| 5 | [Anthropic砸1亿美元验猜想！预测成功率82%，中国AI黑马破纪录](https://aiera.com.cn/asi-post.html?id=129450) | 新智元 | AI |
+| 1 | [团队用上 AI 半年，加班时长没降反升！](https://juejin.cn/post/7722742431653740570) | juejin | AI |
+| 2 | [2026 年度大事件复盘](https://juejin.cn/post/7722381974254452787) | juejin | 认知 |
+| 3 | [Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？](https://juejin.cn/post/7722741374046846991) | juejin | AI |
+| 4 | [让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界](https://juejin.cn/post/7722340985144868927) | juejin | AI |
+| 5 | [用 AI 搭项目，前端到底怎么选？从全链路到选型的一次梳理](https://juejin.cn/post/7722320783217639439) | juejin | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,7 +24,7 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [谷歌AI同事研发指南](https://aiera.com.cn/asi-post.html?id=129508) | 新智元 | AI |
+| 1 | [我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏](https://juejin.cn/post/7722404239180300338) | juejin | AI |
 | 2 | [如何影响同事的智能体 / How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents) | Hacker News | AI |
 | 3 | [阻止人工智能竞赛的极其简单的方法 / A surprisingly simple way to stop the AI race](https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia) | Recode | AI |
 | 4 | [一些克劳德用户刚刚获得了免费的圣诞节重置，以下是检查您是否符合资格的方法 / Some Claude users just got a free Christmas reset, here's how to check if you're eligible](https://www.makeuseof.com/some-claude-users-just-got-a-free-christmas-reset-heres-how-to-check-if-youre-eligible) | MakeUseOf | AI |
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿](https://aiera.com.cn/asi-post.html?id=129553) | 新智元 | AI |
-| 2 | [中国队重磅开源，DeepSeek和Claude全支持！「读脑」神器BrainToken来了](https://aiera.com.cn/asi-post.html?id=129475) | 新智元 | AI |
-| 3 | [OpenAI发布AI智能体婚礼照片及调查结果 - Mashable / Inside the bizarre virtual wedding of 17 OpenAI agents](https://mashable.com/tech/openai-ai-agents-wedding-photos) | Mashable | AI |
-| 4 | [开源人工智能支持者计划华盛顿反对对模型进行身份检查 / Open-source AI backers plan Washington push against ID checks for models](https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face) | The Next Web | AI |
-| 5 | [OpenAI 的新模型设计的 CPU 核心比参考模型快 5 倍 / OpenAI's new model designed a CPU core that's 5x faster than the reference](https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster) | MakeUseOf | AI |
+| 1 | [蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜](https://aiera.com.cn/asi-post.html?id=129575) | 新智元 | AI |
+| 2 | [国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？](https://juejin.cn/post/7722423112956592137) | juejin | AI |
+| 3 | [GLM-5.4 权重放出来了，你的显卡能跑吗？我把 12 月四个开源模型的显存账单算了一遍](https://juejin.cn/post/7722428410299301929) | juejin | AI |
+| 4 | [Palo Alto Networks 收购 Terra Security 以应对人工智能安全威胁 / Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats) | TechCrunch | AI |
+| 5 | [OpenAI发布AI智能体婚礼照片及调查结果 - Mashable / Inside the bizarre virtual wedding of 17 OpenAI agents](https://mashable.com/tech/openai-ai-agents-wedding-photos) | Mashable | AI |
 
-> 共 44 条，以上为 TOP 5。
+> 共 42 条，以上为 TOP 5。
 
 ---
 
@@ -52,8 +52,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [拼多多与乡村主理人的2026](https://mp.weixin.qq.com/s/wIq0VYEgF2jIOOtuXnLRcw) | 三联生活周刊 | 回乡/情感 |
-| 2 | [4项数据揭示创作者如何赶上传统电视和零售业](https://bit.ly/4k5O1PD) | bit.ly | IP |
+| 1 | [法国乡村酒吧正以创纪录的速度关门。这家能重新开业吗？ - The New York Times](https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html) | www.nytimes.com | 回乡 |
+| 2 | [《哈利·波特》粉丝和评论家对新电视剧发表看法](https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss) | www.bbc.co.uk | IP |
+| 3 | [Ask HN: 专注于工程、科学、历史等领域的非 AI YouTube 创作者](https://news.ycombinator.com/item?id=51057259) | news.ycombinator.com | AI/IP |
+| 4 | [通宵粉丝包车助力中国高铁 - South China Morning Post](https://www.scmp.com/economy/china-economy/article/3379335/chartered-high-speed-trains-gain-traction-china-event-crowds-fill-overnight-lulls) | www.scmp.com | IP |
+| 5 | [拼多多与乡村主理人的2026](https://mp.weixin.qq.com/s/wIq0VYEgF2jIOOtuXnLRcw) | 三联生活周刊 | 回乡/情感 |
+
+> 共 6 条，以上为 TOP 5。
 
 ---
 
@@ -61,9 +66,10 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [2025年收入超过100万美元的Oracle员工正陆续离职，OpenAI交易风险不断增加 - Yahoo Finance](https://finance.yahoo.com/technology/articles/oracle-employees-earned-1m-2025-150000040.html) | finance.yahoo.com | AI/变现 |
-| 2 | [我是一名纽约市诗歌作家，年收入约8.5万美元。以下是我如何维持生计的。](https://bit.ly/4Dj11dr) | bit.ly | 变现 |
-| 3 | [尽管广告收入面临威胁，亚马逊仍向 AI 购物助手敞开大门](https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1) | www.ft.com | AI/变现 |
+| 1 | [United、Delta 和 American 正在大幅削减经济舱座位，如今富裕旅客贡献了航空公司一半的收入 - Yahoo Finance](https://finance.yahoo.com/economy/articles/united-delta-american-slashing-economy-110000179.html) | finance.yahoo.com | 变现 |
+| 2 | [打击富人后，中国个人所得税收入有望创下3000亿美元纪录 - Financial Times](https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1) | www.ft.com | 变现 |
+| 3 | [我是一名纽约市诗歌作家，年收入约8.5万美元。以下是我如何维持生计的。](https://bit.ly/4Dj11dr) | bit.ly | 变现 |
+| 4 | [尽管广告收入面临威胁，亚马逊仍向 AI 购物助手敞开大门](https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1) | www.ft.com | AI/变现 |
 
 ---
 
@@ -75,8 +81,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-26T03:30:17.451Z
-- **总资讯数**：3969 条原始 → 648 条筛选后
+- **聚合时间**：2026-12-26T10:40:24.988Z
+- **总资讯数**：3947 条原始 → 638 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
