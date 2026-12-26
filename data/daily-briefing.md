@@ -1,4 +1,4 @@
-# 素心拾穗 · 每日情报 · 2026-12-25（周五）
+# 素心拾穗 · 每日情报 · 2026-12-26（周六）
 
 > 主攻：素心拾穗（践行记录） | 辅：路边放映日记 | 素心观禅暂停
 
@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [一步步演示，全链路使用AI接手一个s山旧系统？(第三讲[下]，长文...](https://mp.weixin.qq.com/s/EjcFx23ycCFLrB5ZsSr7oQ) | 架构师之路 | AI |
-| 2 | [OpenAl内部17个智能体办了场仙侠婚礼？官方公布失控调查报告](https://mp.weixin.qq.com/s/315cLRB081h5pAuEDyHIUw) | AI前线 | AI |
-| 3 | [这才是Anthropic真实的200万Agent网络](https://mp.weixin.qq.com/s/X3crpJYcgkrdEx5eivltFQ) | AI前线 | AI |
-| 4 | [浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己...](https://mp.weixin.qq.com/s/qJMlx0RZ2hWyBsKJbIzSFA) | AI前线 | AI |
-| 5 | [Al 搜索和浏览器都黄了，Perplexity现在是一家 ARR过 10 亿的Agent...](https://mp.weixin.qq.com/s/PTVaEmMuhHqgfnzl4iscdg) | FounderPark | AI |
+| 1 | [Karpathy入职当天被「闭麦」！Anthropic被曝禁碰开放研究](https://aiera.com.cn/asi-post.html?id=129573) | 新智元 | AI |
+| 2 | [当AI接入物理世界，人类还有机会「拔网线」吗？](https://aiera.com.cn/asi-post.html?id=129525) | 新智元 | AI |
+| 3 | [GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？](https://aiera.com.cn/asi-post.html?id=129495) | 新智元 | AI |
+| 4 | [以色列科学家《Science》发文：有了AI，我大概不会招当年的自己](https://aiera.com.cn/asi-post.html?id=129460) | 新智元 | AI |
+| 5 | [Anthropic砸1亿美元验猜想！预测成功率82%，中国AI黑马破纪录](https://aiera.com.cn/asi-post.html?id=129450) | 新智元 | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [谷歌AI同事研发指南](https://mp.weixin.qq.com/s/0yqf7y3cJaxLbaPMKo6FHw) | 新智元 | AI |
-| 2 | [Claude Code 之父公开 12 条 Al 使用技巧，进入2027之前先抄作业](https://mp.weixin.qq.com/s/9GiUb28lHUhrUfi6Pbq4MA) | APPSO | AI |
-| 3 | [Agent的“经验手册”可能在帮倒忙：换个模型成功率暴跌50个点，13...](https://mp.weixin.qq.com/s/LXqoZBeHZOupuGwL2lqktw) | 量子位 | AI |
-| 4 | [我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏](https://juejin.cn/post/7722404239180300338) | juejin | AI |
-| 5 | [追热点总慢半拍？我用GPT6.3重构了内容工作台](https://juejin.cn/post/7722041049229344819) | juejin | AI |
+| 1 | [谷歌AI同事研发指南](https://aiera.com.cn/asi-post.html?id=129508) | 新智元 | AI |
+| 2 | [如何影响同事的智能体 / How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents) | Hacker News | AI |
+| 3 | [阻止人工智能竞赛的极其简单的方法 / A surprisingly simple way to stop the AI race](https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia) | Recode | AI |
+| 4 | [一些克劳德用户刚刚获得了免费的圣诞节重置，以下是检查您是否符合资格的方法 / Some Claude users just got a free Christmas reset, here's how to check if you're eligible](https://www.makeuseof.com/some-claude-users-just-got-a-free-christmas-reset-heres-how-to-check-if-youre-eligible) | MakeUseOf | AI |
+| 5 | [治疗我糟糕的笔迹的最好方法是一个 48 磅重的机器人 / The best cure for my terrible handwriting is a 48-pound robot](https://www.makeuseof.com/the-best-cure-for-my-terrible-handwriting-is-a-48-pound-robot) | MakeUseOf | AI/人文 |
 
-> 共 9 条，以上为 TOP 5。
+> 共 12 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Claude Code之父再发一手教程：12条最新进阶实践](https://mp.weixin.qq.com/s/S-A_2BvrBf35hyaxFxWeSA) | 夕小瑶科技说 | AI |
-| 2 | [全球第一！Claude 5.6 正式发布，1/3成本超越GPT-6.3Astra](https://mp.weixin.qq.com/s/4iGNdZDSXS6oCcWzv6nn8Q) | 夕小瑶科技说 | AI |
-| 3 | [深夜，OpenAl 发布最强闭门模型GPT-Ada，企业入场券被曝1个亿](https://mp.weixin.qq.com/s/fFdmayjUu0yMaLAgGznlnw) | 夕小瑶科技说 | AI |
-| 4 | [Google 发布Gemini Helium，比氢更快还更好！](https://mp.weixin.qq.com/s/oY0mPaS9HvZVIgQORZpIeA) | 夕小瑶科技说 | AI |
-| 5 | [阿里快乐虾米2.0发布，AI音乐从抽卡走向精编](https://mp.weixin.qq.com/s/WACu7E87C4MvyktTq_Ms4Q) | 阿里云开发者 | AI |
+| 1 | [OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿](https://aiera.com.cn/asi-post.html?id=129553) | 新智元 | AI |
+| 2 | [中国队重磅开源，DeepSeek和Claude全支持！「读脑」神器BrainToken来了](https://aiera.com.cn/asi-post.html?id=129475) | 新智元 | AI |
+| 3 | [OpenAI发布AI智能体婚礼照片及调查结果 - Mashable / Inside the bizarre virtual wedding of 17 OpenAI agents](https://mashable.com/tech/openai-ai-agents-wedding-photos) | Mashable | AI |
+| 4 | [开源人工智能支持者计划华盛顿反对对模型进行身份检查 / Open-source AI backers plan Washington push against ID checks for models](https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face) | The Next Web | AI |
+| 5 | [OpenAI 的新模型设计的 CPU 核心比参考模型快 5 倍 / OpenAI's new model designed a CPU core that's 5x faster than the reference](https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster) | MakeUseOf | AI |
 
-> 共 39 条，以上为 TOP 5。
+> 共 44 条，以上为 TOP 5。
 
 ---
 
@@ -54,7 +54,6 @@
 |---|------|------|------|
 | 1 | [拼多多与乡村主理人的2026](https://mp.weixin.qq.com/s/wIq0VYEgF2jIOOtuXnLRcw) | 三联生活周刊 | 回乡/情感 |
 | 2 | [4项数据揭示创作者如何赶上传统电视和零售业](https://bit.ly/4k5O1PD) | bit.ly | IP |
-| 3 | [6项数据揭示2027年创作者经济的机遇与陷阱](https://bit.ly/4up5w1Z) | bit.ly | IP |
 
 ---
 
@@ -76,8 +75,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-25T22:24:56.881Z
-- **总资讯数**：3939 条原始 → 650 条筛选后
+- **聚合时间**：2026-12-26T03:30:17.451Z
+- **总资讯数**：3969 条原始 → 648 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
