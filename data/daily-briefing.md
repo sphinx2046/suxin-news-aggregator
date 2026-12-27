@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Claude被曝偷偷删除蛋白质数据！斯坦福学者怒发警告](https://aiera.com.cn/asi-post.html?id=129739) | 新智元 | AI |
-| 2 | [Anthropic解禁最强Model 8！领先Opus 5.6整整两代](https://aiera.com.cn/asi-post.html?id=129718) | 新智元 | AI |
-| 3 | [高中生暴赚10亿！顶级风投a16z神预测2027：AI反向给人类派活](https://aiera.com.cn/asi-post.html?id=129699) | 新智元 | AI |
-| 4 | [OpenAI华人研究员：纯代码击败神经网络](https://aiera.com.cn/asi-post.html?id=129583) | 新智元 | AI |
-| 5 | [新模式的衰落 / New Model Decay](https://jeremycai.com/writing/new-model-decay) | Hacker News | 其他 |
+| 1 | [回顾 2026 这一年，我的远程工作、开源与商业化](https://sspai.com/post/121051) | sspai | 其他 |
+| 2 | [2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297) | sspai | AI |
+| 3 | [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026) | Hacker News | 其他 |
+| 4 | [日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) | Hacker News | AI |
+| 5 | [Ask HN: 写一本书 / Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910) | Hacker News | 人文 |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Claude 可以用一句话构建自定义 Android 小部件；这是我的使用方法 / Claude can build custom Android widgets with a sentence; here's how I use it](https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude) | Android Police | AI |
-| 2 | [阻止人工智能竞赛的极其简单的方法 / A surprisingly simple way to stop the AI race](https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia) | Recode | AI |
-| 3 | [一些克劳德用户刚刚获得了免费的圣诞节重置，以下是检查您是否符合资格的方法 / Some Claude users just got a free Christmas reset, here's how to check if you're eligible](https://www.makeuseof.com/some-claude-users-just-got-a-free-christmas-reset-heres-how-to-check-if-youre-eligible) | MakeUseOf | AI |
-| 4 | [治疗我糟糕的笔迹的最好方法是一个 48 磅重的机器人 / The best cure for my terrible handwriting is a 48-pound robot](https://www.makeuseof.com/the-best-cure-for-my-terrible-handwriting-is-a-48-pound-robot) | MakeUseOf | AI/人文 |
-| 5 | ['As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back](https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back) | TechRadar | AI |
+| 1 | [Claude can build custom Android widgets with a sentence; here's how I use it](https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude) | Android Police | AI |
+| 2 | [Some Claude users just got a free Christmas reset, here's how to check if you're eligible](https://www.makeuseof.com/some-claude-users-just-got-a-free-christmas-reset-heres-how-to-check-if-youre-eligible) | MakeUseOf | AI |
+| 3 | ['As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back](https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back) | TechRadar | AI |
+| 4 | [一个外包程序员的 AI 自救实战](https://juejin.cn/post/7722800244233355264) | juejin | AI |
+| 5 | [我的 AI 写了一篇教程。我把它删了，重新开始。](https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48) | dev.to | AI |
 
-> 共 9 条，以上为 TOP 5。
+> 共 7 条，以上为 TOP 5。
 
 ---
 
@@ -38,21 +38,19 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [重磅曝光！Claude暗中破坏纠正自己的训练，继任模型也不放过](https://aiera.com.cn/asi-post.html?id=129680) | 新智元 | AI |
-| 2 | [48小时7项突破！从新材料到人造太阳，科学AI迈向自主科研](https://aiera.com.cn/asi-post.html?id=129665) | 新智元 | AI |
-| 3 | [AI数学也产能过剩了？费马大定理推广版都没轮上发布！](https://aiera.com.cn/asi-post.html?id=129648) | 新智元 | AI |
-| 4 | [正面接招GPT-Ada！中国黑马让AI「造世界」：2028提前来了](https://aiera.com.cn/asi-post.html?id=129637) | 新智元 | AI |
-| 5 | [实验性人工智能代理的 OpenAI 婚礼公布了奇怪的细节 / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents](https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents) | Slashdot | AI |
+| 1 | [OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents](https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents) | Slashdot | AI |
+| 2 | [Claude built me an Android launcher that sorts apps better than Android](https://www.androidpolice.com/claude-built-android-launcher-sorts-apps-better-than-android) | Android Police | AI |
+| 3 | [OpenAI's new model designed a CPU core that's 5x faster than the reference](https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster) | MakeUseOf | AI |
+| 4 | [OpenAI just released its most capable model yet, but you can't use it](https://www.makeuseof.com/openai-built-its-best-ai-yet-and-you-cant-use-it) | MakeUseOf | AI |
+| 5 | [A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)](https://www.techmeme.com/261227/p6) | Techmeme | AI |
 
-> 共 40 条，以上为 TOP 5。
+> 共 32 条，以上为 TOP 5。
 
 ---
 
 ## 🔍 同行拆解
 
-| # | 标题 | 来源 | 分类 |
-|---|------|------|------|
-| 1 | [吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量](https://www.ithome.com/1/048/036.htm) | Readhub · AI | AI/IP |
+> 今日无优质信息源，待补充。
 
 ---
 
@@ -60,7 +58,8 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [梅赛德斯-奔驰首席执行官表示，公司商业模式需要改变：“我们必须适应” - Business Insider](https://www.businessinsider.com/mercedes-benz-ceo-ola-kallenius-interview-business-model-auto-industry-2026-12) | www.businessinsider.com | 变现 |
+| 1 | [打击富人后，中国个人所得税收入有望创下3000亿美元纪录 - Financial Times](https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1) | www.ft.com | 变现 |
+| 2 | [梅赛德斯-奔驰首席执行官表示，公司商业模式需要改变：“我们必须适应”](https://bit.ly/4agYlQ5) | bit.ly | 变现 |
 
 ---
 
@@ -72,8 +71,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-27T07:53:22.107Z
-- **总资讯数**：3931 条原始 → 606 条筛选后
+- **聚合时间**：2026-12-27T14:54:18.928Z
+- **总资讯数**：3754 条原始 → 610 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
