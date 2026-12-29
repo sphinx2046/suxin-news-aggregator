@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [谷歌全面封杀Gemini破解密码，P=NP不让证了？](https://aiera.com.cn/asi-post.html?id=130114) | 新智元 | AI |
-| 2 | [黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！](https://aiera.com.cn/asi-post.html?id=130097) | 新智元 | AI |
-| 3 | [刚刚，OpenAI放出完整版BSD猜想证明！又一千禧年难题被破解？](https://aiera.com.cn/asi-post.html?id=130084) | 新智元 | AI |
-| 4 | [VLA一直在绕弯路！具身学习新范式RoLT：标准VLM+极简设计就够了](https://aiera.com.cn/asi-post.html?id=130043) | 新智元 | 其他 |
-| 5 | [中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形](https://aiera.com.cn/asi-post.html?id=129996) | 新智元 | AI |
+| 1 | [克劳德保存的登录信息 / Claude Saved Logins](https://www.producthunt.com/products/claude) | producthunt | AI |
+| 2 | [困惑守护者 1 决策者 / Perplexity Guardian 1 Decider](https://www.producthunt.com/products/perplexity-ai) | producthunt | 其他 |
+| 3 | [多云 / Cloudy](https://www.producthunt.com/products/cloudy-7) | producthunt | 其他 |
+| 4 | [NVIDIA 开放计算机代理 (NOCA) / NVIDIA Open Computer Agent (NOCA)](https://www.producthunt.com/products/nvidia) | producthunt | AI |
+| 5 | [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353) | sspai | 情感 |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Redis 高并发 + AI Harness工程系列，终章完结！（10 大坑清单、Skill、脚本都分享）](https://juejin.cn/post/7723581620900610099) | juejin | AI |
-| 2 | [别把“经验上限”写死进规则库：工业智能体知识分层、格式契约与渐进式索引实战](https://juejin.cn/post/7723417698964897834) | juejin | AI |
-| 3 | [How I use Claude to build tools for my Android phone and laptop](https://www.androidpolice.com/stopped-using-claude-like-chatbot-infinitely-more-useful) | Android Police | AI |
-| 4 | [Some Claude users just got a free Christmas reset, here's how to check if you're eligible](https://www.makeuseof.com/some-claude-users-just-got-a-free-christmas-reset-heres-how-to-check-if-youre-eligible) | MakeUseOf | AI |
+| 1 | [Claude Duet 是我用来交谈的新笔记应用程序 / Claude Duet is my new note-taking app that I talk to](https://www.androidpolice.com/claude-duet-is-my-new-note-taking-app-that-i-talk-to) | Android Police | AI |
+| 2 | [阻止人工智能竞赛的极其简单的方法 / A surprisingly simple way to stop the AI race](https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia) | Recode | AI |
+| 3 | [一些克劳德用户刚刚获得了免费的圣诞节重置，以下是检查您是否符合资格的方法 / Some Claude users just got a free Christmas reset, here's how to check if you're eligible](https://www.makeuseof.com/some-claude-users-just-got-a-free-christmas-reset-heres-how-to-check-if-youre-eligible) | MakeUseOf | AI |
+| 4 | [治疗我糟糕的笔迹的最好方法是一个 48 磅重的机器人 / The best cure for my terrible handwriting is a 48-pound robot](https://www.makeuseof.com/the-best-cure-for-my-terrible-handwriting-is-a-48-pound-robot) | MakeUseOf | AI/人文 |
 | 5 | [一个外包程序员的 AI 自救实战](https://juejin.cn/post/7722800244233355264) | 掘金 · 人工智能本周最热 | AI |
 
-> 共 10 条，以上为 TOP 5。
+> 共 12 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Grok 4.8内部跑分曝光！反超GPT-6.2，马斯克杀回来了](https://aiera.com.cn/asi-post.html?id=130061) | 新智元 | AI |
-| 2 | [Claude 号被封了，我用 agy 手搓了个开源平替 3D Builds（还接上了 Codex）](https://juejin.cn/post/7723178707301761075) | juejin | AI |
-| 3 | [OpenAI's new model designed a CPU core that's 5x faster than the reference](https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster) | MakeUseOf | AI |
-| 4 | [360首次起底“打金”攻击，发布金融行业专项AI安全防护方案](https://www.qbitai.com/2026/12/519893.html) | 量子位 · 每日最新 | AI |
-| 5 | [20%任务吃掉80%Token预算！大模型算账指南来了](https://www.qbitai.com/2026/12/519889.html) | 量子位 · 每日最新 | AI |
+| 1 | [索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则 / Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) | Hacker News | AI |
+| 2 | [PlayStation 更新的隐私政策允许人工智能训练，无需明显选择退出 / PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out](https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out) | Slashdot | AI |
+| 3 | [当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课 / When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027) | TechCrunch | AI |
+| 4 | [PlayStation 隐私政策更新称可能会根据用户个人数据训练人工智能 / PlayStation privacy policy update says it may train AI on users personal data](https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out) | Mashable | AI |
+| 5 | [Moore Threads推出人工智能芯片，首席执行官称美国在计算领域领先7比1 / Moore Threads unveils AI chip as CEO says US leads 7 to 1 in computing](https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap) | The Next Web | AI |
 
-> 共 33 条，以上为 TOP 5。
+> 共 38 条，以上为 TOP 5。
 
 ---
 
@@ -60,10 +60,8 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [OpenAI 计划 2027 年通过对外销售定制 AI 芯片、开发定制模型增加收入，为潜在 IPO 做准备](https://www.gelonghui.com/live/2832915) | Readhub · AI | AI/变现 |
-| 2 | [一人公司之后，谷歌研究负责人说一人课题组将成为可能](https://www.mittrchina.com/news/detail/17455) | Readhub · AI | AI/变现 |
-| 3 | [如果你想变得富有，2027年不同收入水平的人需要存下这些金额 - MarketWatch](https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4) | www.marketwatch.com | 变现 |
-| 4 | [在小县城，该怎么开一人公司？](https://mp.weixin.qq.com/s/tvREGqmmWvUygUFF7rD17g) | 虎嗅App | 变现/回乡 |
+| 1 | [一人公司之后，谷歌研究负责人说一人课题组将成为可能](https://mp.weixin.qq.com/s/9OIxfdXsj5s9ObelwYaw7w) | DeepTech深科技 | 变现 |
+| 2 | [在小县城，该怎么开一人公司？](https://mp.weixin.qq.com/s/tvREGqmmWvUygUFF7rD17g) | 虎嗅App | 变现/回乡 |
 
 ---
 
@@ -75,8 +73,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-29T04:02:33.599Z
-- **总资讯数**：3902 条原始 → 680 条筛选后
+- **聚合时间**：2026-12-29T14:03:01.998Z
+- **总资讯数**：3876 条原始 → 683 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
