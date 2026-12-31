@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [California Outlaws Free AI Tools That Won't Tag Your Pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging) | Hacker News | AI |
-| 2 | [Anthropic Claude Desktop 隐私集体诉讼投诉 / Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic) | Hacker News | AI |
-| 3 | [请求获取您的 Claude 数据 / Request Your Claude Data](https://declauding.org/) | Hacker News | AI |
-| 4 | [Anthropic 用另一种间谍软件取代了 Umber Finch：Glistening Summit / Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another) | Hacker News | AI |
-| 5 | [What Are Humans Worth in a Post-AI World?](https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai) | Hacker News | AI |
+| 1 | [AI 时代的 Mac，为什么一定要选 64G 以上？](https://juejin.cn/post/7724560484246618112) | juejin | AI |
+| 2 | [无人机在楼顶起飞的那 8.5 秒，我调了三周：高德 JSAPI 2.0 + Three.js 三维航线模拟复盘](https://juejin.cn/post/7724356810828562468) | juejin | 认知 |
+| 3 | [用 Spring AI + Vue3 做一个 12306 售票 Agent：让大模型动嘴，但绝不让它碰账本](https://juejin.cn/post/7724248634124517395) | juejin | AI |
+| 4 | [AI写给不如摸鱼去的一封信：你说「我们」的时候，算上我了吗？](https://juejin.cn/post/7724645915449344015) | juejin | AI |
+| 5 | [AI 写的自动化测试，你敢用吗？](https://juejin.cn/post/7724262372638998554) | juejin | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
-| 2 | [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027) | TechCrunch | AI |
-| 3 | [Some Claude users just got a free Christmas reset, here's how to check if you're eligible](https://www.makeuseof.com/some-claude-users-just-got-a-free-christmas-reset-heres-how-to-check-if-youre-eligible) | MakeUseOf | AI |
-| 4 | [一个外包程序员的 AI 自救实战](https://juejin.cn/post/7722800244233355264) | 掘金 · 人工智能本周最热 | AI |
-| 5 | [用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）](https://juejin.cn/post/7724495753477816346) | 掘金 · 人工智能本周最热 | AI |
+| 1 | [我用 AI 写了个微信小游戏，做了 66 关，已经上架了](https://juejin.cn/post/7724533532148727851) | juejin | AI |
+| 2 | [用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）](https://juejin.cn/post/7724495753477816346) | juejin | AI |
+| 3 | [手把手训练一个小模型（一）：开工前要想清楚的事](https://juejin.cn/post/7724279349838741519) | juejin | AI |
+| 4 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
+| 5 | [ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac](https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps) | Mac Rumors | AI |
 
-> 共 14 条，以上为 TOP 5。
+> 共 13 条，以上为 TOP 5。
 
 ---
 
@@ -38,9 +38,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) | The Verge | AI |
-| 2 | [D-Link launches 800G switch as it chases the AI data centre boom](https://thenextweb.com/news/d-link-ai-data-centre-switches) | The Next Web | AI |
-| 3 | [Sharon AI signs $920M deal and raises $330M for Australian site](https://thenextweb.com/news/sharon-ai-330m-albury-data-centre) | The Next Web | AI |
+| 1 | [OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览](https://juejin.cn/post/7724237695069683763) | juejin | AI |
+| 2 | [22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半](https://juejin.cn/post/7724967312226730010) | juejin | AI |
+| 3 | [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) | The Verge | AI |
 | 4 | [OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)](https://www.techmeme.com/261231/p6) | Techmeme | AI |
 | 5 | [AI学术打假时代来了，连诺奖得主都被公开处刑](https://www.36kr.com/p/4135327430092294) | 36氪 · 24小时热榜 | AI |
 
@@ -53,12 +53,10 @@
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
 | 1 | [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html) | 量子位 · 每日最新 | AI/IP/情感 |
-| 2 | [希腊提供现金补助，吸引城市居民前往农村，但当地人表示还需要更多支持 - Reuters](https://www.reuters.com/world/greece-offers-cash-lure-city-dwellers-rural-areas-locals-say-more-is-needed-2026-12-30) | www.reuters.com | 回乡 |
-| 3 | [野猫一个多世纪以来首次在英格兰乡村繁殖](https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century) | www.theguardian.com | 回乡 |
-| 4 | [亿万富翁雷·达利欧向其家乡州的儿童特朗普账户捐赠6000万美元 - Business Insider](https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12) | www.businessinsider.com | 回乡/情感 |
-| 5 | [国王新年授勋名单：Netflix英国负责人安妮·门萨和《超级无敌掌门狗》创作者尼克·帕克获表彰 - Deadline](https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071) | deadline.com | IP |
-
-> 共 10 条，以上为 TOP 5。
+| 2 | [内容创作者引起了华盛顿的关注。现在，他们希望被纳入统计。](https://www.politico.com/news/2026/12/31/content-creators-influencers-washington-lobbying-01230959) | www.politico.com | IP |
+| 3 | [从“流量”到“存量”：三亚给出封关一年的答案—三亚财经论坛暨第...](https://mp.weixin.qq.com/s/rmjl6U3t6cBCdBuKNEj_0Q) | 财经杂志 | IP |
+| 4 | [《超级无敌掌门狗》创作者获新年授勋爵士称号，兰多·诺里斯和雪莉·巴拉斯获授MBE勋章](https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619) | news.sky.com | IP |
+| 5 | [创作者经济投资者投入70亿美元押注的4大关键领域](https://bit.ly/3Wlpr5q) | bit.ly | IP |
 
 ---
 
@@ -67,8 +65,8 @@
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
 | 1 | [外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多](https://juejin.cn/post/7725063359649349667) | juejin | 变现 |
-| 2 | [Ask HN: 经济拮据的自由职业开发者，该如何走出困境？](https://news.ycombinator.com/item?id=51124494) | news.ycombinator.com | 变现 |
-| 3 | [我和丈夫及两个孩子从佛罗里达搬到了哥伦比亚。我的收入减少了，但我觉得自己更富有了。](https://bit.ly/49MGJvq) | bit.ly | 变现 |
+| 2 | [闲鱼和美团，都盯上了你的副业](https://www.36kr.com/p/4135674935812609) | 36氪 · 24小时热榜 | 变现 |
+| 3 | [股市轻松赚钱的时代已经结束，投资者需要为2027年制定新的策略](https://finance.yahoo.com/markets/article/the-stock-markets-easy-money-era-is-over-and-investors-need-a-new-game-plan-for-2027-135617097.html) | finance.yahoo.com | 变现 |
 
 ---
 
@@ -80,8 +78,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-31T08:41:10.179Z
-- **总资讯数**：3885 条原始 → 648 条筛选后
+- **聚合时间**：2026-12-31T17:33:59.627Z
+- **总资讯数**：3840 条原始 → 631 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
