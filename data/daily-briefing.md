@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [AI 时代的 Mac，为什么一定要选 64G 以上？](https://juejin.cn/post/7724560484246618112) | juejin | AI |
-| 2 | [无人机在楼顶起飞的那 8.5 秒，我调了三周：高德 JSAPI 2.0 + Three.js 三维航线模拟复盘](https://juejin.cn/post/7724356810828562468) | juejin | 认知 |
-| 3 | [用 Spring AI + Vue3 做一个 12306 售票 Agent：让大模型动嘴，但绝不让它碰账本](https://juejin.cn/post/7724248634124517395) | juejin | AI |
-| 4 | [AI写给不如摸鱼去的一封信：你说「我们」的时候，算上我了吗？](https://juejin.cn/post/7724645915449344015) | juejin | AI |
-| 5 | [AI 写的自动化测试，你敢用吗？](https://juejin.cn/post/7724262372638998554) | juejin | AI |
+| 1 | [精英与 slop的合流](https://mp.weixin.qq.com/s/AfXO2wLn9KtANmLUgaEJAw) | 产品犬舍 | 其他 |
+| 2 | [古典产品的元逻辑：演化论与1975年的GALL定律](https://mp.weixin.qq.com/s/q71n1ICQPzKcL1x-_R1Qgw) | 产品犬舍 | 其他 |
+| 3 | [2026，人类一败涂地的一年。](https://mp.weixin.qq.com/s/qPKcVL3ZTV29ccURVukt_w) | 夕小瑶科技说 | 其他 |
+| 4 | [被扒光了](https://mp.weixin.qq.com/s/TLVKPreqvU1m4YnOpxGcHg) | 夕小瑶科技说 | 其他 |
+| 5 | [烧掉数万亿 Token、数百 Agent 连跑周：Cursor“从零写浏览器”，](https://mp.weixin.qq.com/s/aXhDQk7Wxa6rZg4ms0I3Tg) | 前端之巅 | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [我用 AI 写了个微信小游戏，做了 66 关，已经上架了](https://juejin.cn/post/7724533532148727851) | juejin | AI |
-| 2 | [用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）](https://juejin.cn/post/7724495753477816346) | juejin | AI |
-| 3 | [手把手训练一个小模型（一）：开工前要想清楚的事](https://juejin.cn/post/7724279349838741519) | juejin | AI |
-| 4 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
-| 5 | [ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac](https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps) | Mac Rumors | AI |
+| 1 | [如何用AgentSwarm在20天内迭代 70 个模型版本](https://mp.weixin.qq.com/s/zFC7vJWusP-u8x37OdU7iw) | 阿里云开发者 | AI |
+| 2 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
+| 3 | [ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac](https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps) | Mac Rumors | AI |
+| 4 | [6 Claude prompts that turned my messy workflow into a clear daily plan](https://www.androidpolice.com/5-claude-prompts-that-turned-my-messy-workflow-into-a-clear-daily-plan) | Android Police | AI |
+| 5 | [The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)](https://www.techmeme.com/261231/p17) | Techmeme | AI |
 
-> 共 13 条，以上为 TOP 5。
+> 共 14 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览](https://juejin.cn/post/7724237695069683763) | juejin | AI |
-| 2 | [22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半](https://juejin.cn/post/7724967312226730010) | juejin | AI |
-| 3 | [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) | The Verge | AI |
-| 4 | [OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)](https://www.techmeme.com/261231/p6) | Techmeme | AI |
-| 5 | [AI学术打假时代来了，连诺奖得主都被公开处刑](https://www.36kr.com/p/4135327430092294) | 36氪 · 24小时热榜 | AI |
+| 1 | [马斯克急了！Grok蒸馏Claude被曝光，SpaceX股价大跌](https://mp.weixin.qq.com/s/ghg4Gex0Qcjovv91QXtoMw) | 夕小瑶科技说 | AI |
+| 2 | [Claude Code 之父再发一手教程：12条最新进阶实践](https://mp.weixin.qq.com/s/S-A_2BvrBf35hyaxFxWeSA) | 夕小瑶科技说 | AI |
+| 3 | [全球第一！Claude 5.6 正式发布，1/3成本超越GPT-6.3Astra](https://mp.weixin.qq.com/s/4iGNdZDSXS6oCcWzv6nn8Q) | 夕小瑶科技说 | AI |
+| 4 | [Anthropic工程负责人警告：大模型每升级一次，就有一批创业公司消失](https://mp.weixin.qq.com/s/6X2znWKN-CbRklf2smMVjw) | AI前线 | AI |
+| 5 | [104款AI，谁更适合做科研？甲子指数来了！](https://mp.weixin.qq.com/s/Ok00wgtQNDflwIUuAgmKcQ) | 甲子光年 | AI |
 
-> 共 33 条，以上为 TOP 5。
+> 共 39 条，以上为 TOP 5。
 
 ---
 
@@ -52,11 +52,10 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html) | 量子位 · 每日最新 | AI/IP/情感 |
-| 2 | [内容创作者引起了华盛顿的关注。现在，他们希望被纳入统计。](https://www.politico.com/news/2026/12/31/content-creators-influencers-washington-lobbying-01230959) | www.politico.com | IP |
-| 3 | [从“流量”到“存量”：三亚给出封关一年的答案—三亚财经论坛暨第...](https://mp.weixin.qq.com/s/rmjl6U3t6cBCdBuKNEj_0Q) | 财经杂志 | IP |
-| 4 | [《超级无敌掌门狗》创作者获新年授勋爵士称号，兰多·诺里斯和雪莉·巴拉斯获授MBE勋章](https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619) | news.sky.com | IP |
-| 5 | [创作者经济投资者投入70亿美元押注的4大关键领域](https://bit.ly/3Wlpr5q) | bit.ly | IP |
+| 1 | [做自媒体最倒霉的，就是混得还不错](https://mp.weixin.qq.com/s/8r4e8jQpLkBJwUAgSr0PBQ) | 九边 | IP |
+| 2 | [从海归硕士到木工学徒，一个年轻人决定回农村安家](https://mp.weixin.qq.com/s/W1Ny5jotNuT5jpf5fZoEpw) | 三联生活周刊 | 回乡/情感 |
+| 3 | [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html) | 量子位 · 每日最新 | AI/IP/情感 |
+| 4 | [内容创作者引起了华盛顿的关注。现在，他们希望被纳入统计。](https://www.politico.com/news/2026/12/31/content-creators-influencers-washington-lobbying-01230959) | www.politico.com | IP |
 
 ---
 
@@ -64,9 +63,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多](https://juejin.cn/post/7725063359649349667) | juejin | 变现 |
+| 1 | [最高赚近50万元，A股年内打新有多赚钱？](https://mp.weixin.qq.com/s/jZ74FI3eKFNolrlkge6sxg) | 财经杂志 | 变现 |
 | 2 | [闲鱼和美团，都盯上了你的副业](https://www.36kr.com/p/4135674935812609) | 36氪 · 24小时热榜 | 变现 |
-| 3 | [股市轻松赚钱的时代已经结束，投资者需要为2027年制定新的策略](https://finance.yahoo.com/markets/article/the-stock-markets-easy-money-era-is-over-and-investors-need-a-new-game-plan-for-2027-135617097.html) | finance.yahoo.com | 变现 |
+| 3 | [外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多](https://juejin.cn/post/7725063359649349667) | juejin | 变现 |
 
 ---
 
@@ -78,8 +77,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-31T17:33:59.627Z
-- **总资讯数**：3840 条原始 → 631 条筛选后
+- **聚合时间**：2026-12-31T22:53:17.349Z
+- **总资讯数**：3802 条原始 → 648 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
