@@ -1,4 +1,4 @@
-# 素心拾穗 · 每日情报 · 2026-12-31（周四）
+# 素心拾穗 · 每日情报 · 2027-01-01（周五）
 
 > 主攻：素心拾穗（践行记录） | 辅：路边放映日记 | 素心观禅暂停
 
@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [精英与 slop的合流](https://mp.weixin.qq.com/s/AfXO2wLn9KtANmLUgaEJAw) | 产品犬舍 | 其他 |
-| 2 | [古典产品的元逻辑：演化论与1975年的GALL定律](https://mp.weixin.qq.com/s/q71n1ICQPzKcL1x-_R1Qgw) | 产品犬舍 | 其他 |
-| 3 | [2026，人类一败涂地的一年。](https://mp.weixin.qq.com/s/qPKcVL3ZTV29ccURVukt_w) | 夕小瑶科技说 | 其他 |
-| 4 | [被扒光了](https://mp.weixin.qq.com/s/TLVKPreqvU1m4YnOpxGcHg) | 夕小瑶科技说 | 其他 |
-| 5 | [烧掉数万亿 Token、数百 Agent 连跑周：Cursor“从零写浏览器”，](https://mp.weixin.qq.com/s/aXhDQk7Wxa6rZg4ms0I3Tg) | 前端之巅 | AI |
+| 1 | [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses) | Hacker News | AI |
+| 2 | [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) | Hacker News | 其他 |
+| 3 | [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling) | Hacker News | AI |
+| 4 | [Open Game Master – Self Hosted D&D Server with AI DM](https://opengamemaster.com/) | Hacker News | AI |
+| 5 | [失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are) | Hacker News | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [如何用AgentSwarm在20天内迭代 70 个模型版本](https://mp.weixin.qq.com/s/zFC7vJWusP-u8x37OdU7iw) | 阿里云开发者 | AI |
-| 2 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
-| 3 | [ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac](https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps) | Mac Rumors | AI |
-| 4 | [6 Claude prompts that turned my messy workflow into a clear daily plan](https://www.androidpolice.com/5-claude-prompts-that-turned-my-messy-workflow-into-a-clear-daily-plan) | Android Police | AI |
-| 5 | [The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)](https://www.techmeme.com/261231/p17) | Techmeme | AI |
+| 1 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
+| 2 | [ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac](https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps) | Mac Rumors | AI |
+| 3 | [The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)](https://www.techmeme.com/261231/p17) | Techmeme | AI |
+| 4 | [Google DeepMind builds new machine learning models it says could help grid operators relieve power congestion](https://www.techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion) | TechRadar | AI |
+| 5 | [SK Hynix set to spend over $10 billion on building out AI — Samsung's big rival set for major expansion, thanks to some deep pockets](https://www.techradar.com/pro/sk-hynix-set-to-spend-over-usd10-billion-on-building-out-ai-samsungs-big-rival-set-for-major-expansion) | TechRadar | AI |
 
-> 共 14 条，以上为 TOP 5。
+> 共 15 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [马斯克急了！Grok蒸馏Claude被曝光，SpaceX股价大跌](https://mp.weixin.qq.com/s/ghg4Gex0Qcjovv91QXtoMw) | 夕小瑶科技说 | AI |
-| 2 | [Claude Code 之父再发一手教程：12条最新进阶实践](https://mp.weixin.qq.com/s/S-A_2BvrBf35hyaxFxWeSA) | 夕小瑶科技说 | AI |
-| 3 | [全球第一！Claude 5.6 正式发布，1/3成本超越GPT-6.3Astra](https://mp.weixin.qq.com/s/4iGNdZDSXS6oCcWzv6nn8Q) | 夕小瑶科技说 | AI |
-| 4 | [Anthropic工程负责人警告：大模型每升级一次，就有一批创业公司消失](https://mp.weixin.qq.com/s/6X2znWKN-CbRklf2smMVjw) | AI前线 | AI |
-| 5 | [104款AI，谁更适合做科研？甲子指数来了！](https://mp.weixin.qq.com/s/Ok00wgtQNDflwIUuAgmKcQ) | 甲子光年 | AI |
+| 1 | [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) | The Verge | AI |
+| 2 | [xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)](https://www.techmeme.com/261231/p14) | Techmeme | AI |
+| 3 | [Claude 号被封了，我用 agy 手搓了个开源平替 3D Builds（还接上了 Codex）](https://juejin.cn/post/7723178707301761075) | 掘金 · 人工智能本周最热 | AI |
+| 4 | [22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半](https://juejin.cn/post/7724967312226730010) | 掘金 · 人工智能本周最热 | AI |
+| 5 | [200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了](https://www.qbitai.com/2026/12/520277.html) | 量子位 · 每日最新 | AI |
 
-> 共 39 条，以上为 TOP 5。
+> 共 38 条，以上为 TOP 5。
 
 ---
 
@@ -52,9 +52,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [做自媒体最倒霉的，就是混得还不错](https://mp.weixin.qq.com/s/8r4e8jQpLkBJwUAgSr0PBQ) | 九边 | IP |
-| 2 | [从海归硕士到木工学徒，一个年轻人决定回农村安家](https://mp.weixin.qq.com/s/W1Ny5jotNuT5jpf5fZoEpw) | 三联生活周刊 | 回乡/情感 |
-| 3 | [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html) | 量子位 · 每日最新 | AI/IP/情感 |
+| 1 | [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html) | 量子位 · 每日最新 | AI/IP/情感 |
+| 2 | [做自媒体最倒霉的，就是混得还不错](https://mp.weixin.qq.com/s/8r4e8jQpLkBJwUAgSr0PBQ) | 九边 | IP |
+| 3 | [从海归硕士到木工学徒，一个年轻人决定回农村安家](https://mp.weixin.qq.com/s/W1Ny5jotNuT5jpf5fZoEpw) | 三联生活周刊 | 回乡/情感 |
 | 4 | [内容创作者引起了华盛顿的关注。现在，他们希望被纳入统计。](https://www.politico.com/news/2026/12/31/content-creators-influencers-washington-lobbying-01230959) | www.politico.com | IP |
 
 ---
@@ -63,9 +63,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [最高赚近50万元，A股年内打新有多赚钱？](https://mp.weixin.qq.com/s/jZ74FI3eKFNolrlkge6sxg) | 财经杂志 | 变现 |
-| 2 | [闲鱼和美团，都盯上了你的副业](https://www.36kr.com/p/4135674935812609) | 36氪 · 24小时热榜 | 变现 |
-| 3 | [外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多](https://juejin.cn/post/7725063359649349667) | juejin | 变现 |
+| 1 | [闲鱼和美团，都盯上了你的副业](https://www.36kr.com/p/4135674935812609) | 36氪 · 24小时热榜 | 变现 |
+| 2 | [外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多](https://juejin.cn/post/7725063359649349667) | juejin | 变现 |
+| 3 | [最高赚近50万元，A股年内打新有多赚钱？](https://mp.weixin.qq.com/s/jZ74FI3eKFNolrlkge6sxg) | 财经杂志 | 变现 |
 
 ---
 
@@ -77,8 +77,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2026-12-31T22:53:17.349Z
-- **总资讯数**：3802 条原始 → 648 条筛选后
+- **聚合时间**：2027-01-01T04:12:44.138Z
+- **总资讯数**：3886 条原始 → 654 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
