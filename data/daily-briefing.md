@@ -10,11 +10,11 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [29岁华裔AI掌门公开道歉！45分钟闭门谈话，把全人类都骂了](https://aiera.com.cn/asi-post.html?id=130689) | 新智元 | AI |
-| 2 | [ChatGPT消费产品掌门人传跳槽Anthropic！周活12亿的「头号大脑」倒戈？](https://aiera.com.cn/asi-post.html?id=130648) | 新智元 | AI |
-| 3 | [曾唯一击败OpenAI的人类冠军，被GPT-6.3四分钟打服了！](https://aiera.com.cn/asi-post.html?id=130632) | 新智元 | AI |
-| 4 | [OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？](https://aiera.com.cn/asi-post.html?id=130617) | 新智元 | AI |
-| 5 | [刚刚，Anthropic道歉了！](https://aiera.com.cn/asi-post.html?id=130592) | 新智元 | AI |
+| 1 | [人工智能厨房设计工作室 / AI Kitchen Design Studio](https://www.producthunt.com/products/ai-kitchen-design-studio) | producthunt | AI |
+| 2 | [人工智能卖家实验室 / AI Seller Lab](https://www.producthunt.com/products/ai-seller-lab) | producthunt | AI |
+| 3 | [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846) | sspai | AI |
+| 4 | [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353) | sspai | 情感 |
+| 5 | [都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442) | sspai | AI |
 
 > 共 15 条，以上为 TOP 5。
 
@@ -24,13 +24,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程](https://juejin.cn/post/7725054417531863081) | juejin | AI |
-| 2 | [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
-| 3 | [For smart home tinkerers, Tuya's OTTO is a talking robot you build](https://www.androidpolice.com/for-smart-home-tinkerers-tuyas-otto-is-a-talking-robot-you-build) | Android Police | AI |
-| 4 | [用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）](https://juejin.cn/post/7724495753477816346) | 掘金 · 人工智能本周最热 | AI |
-| 5 | [手把手训练一个小模型（一）：开工前要想清楚的事](https://juejin.cn/post/7724279349838741519) | 掘金 · 人工智能本周最热 | AI |
+| 1 | [如何使用 Gemini 保存 Google Find Hub 中任何内容的位置 / How to Use Gemini to Save the Location of Anything in Google Find Hub](https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub) | Wired | AI |
+| 2 | [如何让 Google 文档中的 AI 弹出窗口消失 / How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs) | TechCrunch | AI |
+| 3 | [我尝试了克劳德的快速写作；现在我想从 Android 版 Gboard 获得更多信息 / I tried Claude's Quick Write; now I want more from Gboard on Android](https://www.androidpolice.com/i-tried-claude-quick-write-i-want-more-from-gboard-android) | Android Police | AI |
+| 4 | [对于智能家居爱好者来说，涂鸦的 OTTO 是您打造的会说话的机器人 / For smart home tinkerers, Tuya's OTTO is a talking robot you build](https://www.androidpolice.com/for-smart-home-tinkerers-tuyas-otto-is-a-talking-robot-you-build) | Android Police | AI |
+| 5 | [阻止人工智能竞赛的极其简单的方法 / A surprisingly simple way to stop the AI race](https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia) | Recode | AI |
 
-> 共 11 条，以上为 TOP 5。
+> 共 16 条，以上为 TOP 5。
 
 ---
 
@@ -38,13 +38,13 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) | The Verge | AI |
-| 2 | [US startups raised a record $618.5B in 2026, and AI took 80% of it](https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook) | The Next Web | AI |
-| 3 | [China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)](https://www.techmeme.com/270101/p15) | Techmeme | AI |
-| 4 | [PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)](https://www.techmeme.com/270101/p14) | Techmeme | AI |
-| 5 | [US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)](https://www.techmeme.com/270101/p13) | Techmeme | AI |
+| 1 | [谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能 / Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) | The Verge | AI |
+| 2 | [2026年美国初创公司筹集了创纪录的$618.5B，人工智能占据了其中的80% / US startups raised a record $618.5B in 2026, and AI took 80% of it](https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook) | The Next Web | AI |
+| 3 | [最新的克劳德隐私发现对人类来说根本不是一个好兆头 / The latest Claude privacy discovery isn’t a good look for Anthropic at all](https://www.makeuseof.com/the-latest-claude-privacy-discovery-isnt-a-good-look-for-anthropic-at-all) | MakeUseOf | AI |
+| 4 | [A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)](https://www.techmeme.com/270102/p3) | Techmeme | AI |
+| 5 | [China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)](https://www.techmeme.com/270101/p15) | Techmeme | AI |
 
-> 共 33 条，以上为 TOP 5。
+> 共 35 条，以上为 TOP 5。
 
 ---
 
@@ -52,7 +52,7 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [一个世纪以来，首次发现野猫在英格兰乡村繁衍生息 - The Independent](https://www.independent.co.uk/news/uk/home-news/wildcats-uk-english-countryside-somerset-b3110944.html) | www.independent.co.uk | 回乡 |
+| 1 | [欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬](https://www.ithome.com/1/050/976.htm) | Readhub · AI | AI/IP |
 | 2 | [我28岁时失去了波士顿新闻主播的工作。现在我是一名内容创作者，平均每条 Instagram Reels 视频赚4,000美元。](https://bit.ly/4kbyJdi) | bit.ly | IP |
 | 3 | [据19位业内人士介绍，2027年值得关注的11个创作者经济趋势](https://bit.ly/4aqFthH) | bit.ly | IP |
 
@@ -62,8 +62,9 @@
 
 | # | 标题 | 来源 | 分类 |
 |---|------|------|------|
-| 1 | [独立开发者的福音！不用买服务器，免费给自己的网站装个数据分析后台](https://juejin.cn/post/7724909124697800742) | juejin | 变现 |
-| 2 | [一个老老实实赚钱的时代，正在到来](https://mp.weixin.qq.com/s/t0mw_rJQ5kuNP7sLPfFfXQ) | 刘润 | 变现 |
+| 1 | [DevRevenue - 让你的 Chrome 扩展实现变现，无需后端](https://www.producthunt.com/r/Z6I45XWTEOVKUB) | www.producthunt.com | 变现 |
+| 2 | [高收入者若拒绝和解提议，可能需承担雇主的法律费用](https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece?syn-25a6b1a6=1) | www.ft.com | 变现 |
+| 3 | [一个老老实实赚钱的时代，正在到来](https://mp.weixin.qq.com/s/t0mw_rJQ5kuNP7sLPfFfXQ) | 刘润 | 变现 |
 
 ---
 
@@ -75,8 +76,8 @@
 
 ## 📊 数据底座统计
 
-- **聚合时间**：2027-01-02T02:17:47.563Z
-- **总资讯数**：3790 条原始 → 590 条筛选后
+- **聚合时间**：2027-01-02T10:55:45.167Z
+- **总资讯数**：3781 条原始 → 579 条筛选后
 - **覆盖站点**：14 个来源
 - **筛选主题**：AI/科技/认知/IP/变现/回乡
 
